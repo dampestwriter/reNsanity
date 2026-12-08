@@ -1,0 +1,15 @@
+/build/
+/out/
+/tools/toolchain/
+__pycache__/
+
+*.[iI][sS][oO]
+*.[cC][hH][dD]
+*.[cC][sS][oO]
+*.elf
+*.irx
+*.nro
+*.nsp
+*.xci
+/SLES_525.68
+/SLUS_209.09

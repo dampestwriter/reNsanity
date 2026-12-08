@@ -1,0 +1,3582 @@
+ArchiveLoader_Methods	1	(i32, i32) -> nil
+ArchiveLoader_Methods	2	(i32, i32, i32, i32) -> nil
+ArchiveLoader_Methods	3	(i32, i32, i32, i32) -> nil
+BanksHeader_methods	1	(i32, i32) -> nil
+BanksHeader_methods	2	(i32, i32) -> nil
+BanksHeader_methods	3	(i32) -> nil
+BanksHeader_methods	5	(i32, i32) -> nil
+BanksHeader_methods	6	(i32, i32) -> nil
+BaseTriggerNode_Methods	0	(i32, i32) -> nil
+BaseTriggerNode_Methods	1	(i32, i32) -> nil
+BaseTriggerNode_Methods	2	(i32, i32) -> nil
+BaseTriggerNode_Methods	3	(i32, i32) -> nil
+BaseTriggerNode_Methods	4	(i32, i32, i32) -> i32
+BaseTriggerNode_Methods	5	(i32) -> i32
+BaseTriggerNode_Methods	6	(i32, i32) -> nil
+BaseTriggerNode_Methods	7	(i32, i32, i32) -> nil
+BaseTriggerNode_Methods	8	(i32, i32) -> i32
+BaseTriggerNode_Methods	9	(i32) -> nil
+BaseTriggerNode_Methods	11	(i32) -> nil
+BaseTriggerNode_Methods	12	(i32, i32) -> nil
+BaseTriggerNode_Methods	13	(i32, i32) -> nil
+BaseTriggerNode_Methods	14	(i32, i32) -> nil
+BaseTriggerNode_Methods	15	(i32, i32) -> nil
+BaseTriggerNode_Methods	20	(i32) -> nil
+BaseTriggerNode_Methods	21	(i32, i32) -> nil
+BaseTriggerNode_Methods	22	(i32) -> nil
+BaseTriggerNode_Methods	23	(i32, i32) -> i32
+BaseTriggerNode_Methods	24	(i32) -> nil
+BaseTriggerNode_Methods	25	(i32) -> i32
+BaseTriggerNode_Methods	26	eabi
+BaseTriggerNode_Methods	27	eabi
+BaseTriggerNode_Methods	35	(i32) -> nil
+BaseTriggerNode_Methods	36	(i32, i32) -> i32
+BaseTriggerNode_Methods	42	(i32, i32) -> nil
+BaseTriggerNode_Methods	43	(i32, i32) -> nil
+BinaryReader_Methods	1	(i32, i32) -> nil
+BinaryReader_Methods	2	(i32, i32, i32, i32) -> i32
+BinaryReader_Methods	3	(i32, i32, i32) -> nil
+BinaryReader_Methods	4	(i32, i32, i32) -> i32
+BinaryReader_Methods	5	(i32) -> nil
+BinaryReader_Methods	6	(i32) -> i32
+BinaryReader_Methods	7	(i32) -> i32
+BinaryReader_Methods	8	(i32) -> i32
+BinaryReader_Methods	9	(i32) -> i32
+BinaryReader_Methods	10	(i32) -> nil
+BinaryReader_Methods	11	(i32) -> nil
+BinaryReader_Methods	12	(i32, i32) -> nil
+BinaryReader_Methods	13	(i32, i32) -> nil
+BinaryReader_Methods	14	(i32, i32) -> nil
+BinaryReader_Methods	15	(i32, i32) -> nil
+BinaryReader_Methods	16	(i32, i32) -> nil
+BinaryReader_Methods	17	(i32, i32) -> nil
+BinaryReader_Methods	18	(i32, i32) -> nil
+BinaryReader_Methods	19	(i32, i32) -> nil
+BinaryReader_Methods	20	(i32, i32) -> nil
+BinaryReader_Methods	21	(i32, i32) -> nil
+BinaryReader_Methods	22	(i32, i32) -> nil
+BinaryReader_Methods	23	(i32, i32) -> nil
+BinaryReader_Methods	24	(i32, i32) -> nil
+BinaryReader_Methods	25	(i32, i32) -> nil
+BinaryReader_Methods	26	(i32, i64) -> nil
+BinaryReader_Methods	27	(i32, i32) -> nil
+BinaryReader_Methods	28	(i32, i32) -> nil
+BinaryReader_Methods	29	(i32, i32) -> nil
+BinaryReader_Methods	30	(i32, i64) -> nil
+BinaryReader_Methods	31	(i32, i32) -> nil
+BinaryReader_Methods	32	(i32, i32) -> nil
+BinaryReader_Methods	33	eabi
+CameraNode_Methods	0	(i32, i32) -> nil
+CameraNode_Methods	1	(i32, i32) -> nil
+CameraNode_Methods	2	(i32, i32) -> nil
+CameraNode_Methods	3	(i32, i32) -> nil
+CameraNode_Methods	4	(i32, i32, i32) -> i32
+CameraNode_Methods	5	(i32) -> i32
+CameraNode_Methods	6	(i32, i32) -> nil
+CameraNode_Methods	7	(i32, i32, i32) -> nil
+CameraNode_Methods	8	(i32, i32) -> i32
+CameraNode_Methods	9	(i32) -> nil
+CameraNode_Methods	11	(i32) -> nil
+CameraNode_Methods	12	(i32, i32) -> nil
+CameraNode_Methods	13	(i32, i32) -> nil
+CameraNode_Methods	14	(i32, i32) -> nil
+CameraNode_Methods	15	(i32, i32) -> nil
+CameraNode_Methods	20	(i32) -> nil
+CameraNode_Methods	21	(i32, i32) -> nil
+CameraNode_Methods	22	(i32) -> nil
+CameraNode_Methods	23	(i32, i32) -> i32
+CameraNode_Methods	24	(i32) -> nil
+CameraNode_Methods	25	(i32) -> i32
+CameraNode_Methods	26	eabi
+CameraNode_Methods	27	eabi
+CameraNode_Methods	35	(i32) -> nil
+CameraNode_Methods	36	(i32, i32) -> i32
+CameraNode_Methods	42	(i32, i32) -> nil
+CameraNode_Methods	43	(i32, i32) -> nil
+CameraSubtypeBase_Methods	1	(i32, i32) -> nil
+CameraSubtypeBase_Methods	2	(i32, i32, i32, i32) -> f32
+CameraSubtypeBase_Methods	3	eabi
+CameraSubtypeBase_Methods	4	(i32, i32, i32) -> nil
+CameraSubtypeBase_Methods	5	(i32) -> i32
+CameraSubtypeBase_Methods	6	(i32, i32) -> nil
+CameraSubtype_0x1C02_Methods	1	(i32, i32) -> nil
+CameraSubtype_0x1C02_Methods	2	(i32, i32, i32, i32) -> f32
+CameraSubtype_0x1C02_Methods	3	eabi
+CameraSubtype_0x1C02_Methods	4	(i32, i32, i32) -> nil
+CameraSubtype_0x1C02_Methods	5	(i32) -> i32
+CameraSubtype_0x1C02_Methods	6	(i32, i32) -> nil
+CameraSubtype_0x1C03_Methods	1	(i32, i32) -> nil
+CameraSubtype_0x1C03_Methods	2	(i32, i32, i32, i32) -> f32
+CameraSubtype_0x1C03_Methods	3	eabi
+CameraSubtype_0x1C03_Methods	4	(i32, i32, i32) -> nil
+CameraSubtype_0x1C03_Methods	5	(i32) -> i32
+CameraSubtype_0x1C03_Methods	6	(i32, i32) -> nil
+CameraSubtype_0x1C04_Methods	1	(i32, i32) -> nil
+CameraSubtype_0x1C04_Methods	2	(i32, i32, i32, i32) -> f32
+CameraSubtype_0x1C04_Methods	3	eabi
+CameraSubtype_0x1C04_Methods	4	(i32, i32, i32) -> nil
+CameraSubtype_0x1C04_Methods	5	(i32) -> i32
+CameraSubtype_0x1C04_Methods	6	(i32, i32) -> nil
+CameraSubtype_0x1C06_Methods	1	(i32, i32) -> nil
+CameraSubtype_0x1C06_Methods	2	(i32, i32, i32, i32) -> f32
+CameraSubtype_0x1C06_Methods	3	eabi
+CameraSubtype_0x1C06_Methods	4	(i32, i32, i32) -> nil
+CameraSubtype_0x1C06_Methods	5	(i32) -> i32
+CameraSubtype_0x1C06_Methods	6	(i32, i32) -> nil
+CameraSubtype_0x1C09_Methods	1	(i32, i32) -> nil
+CameraSubtype_0x1C09_Methods	2	(i32, i32, i32, i32) -> f32
+CameraSubtype_0x1C09_Methods	3	eabi
+CameraSubtype_0x1C09_Methods	4	(i32, i32, i32) -> nil
+CameraSubtype_0x1C09_Methods	5	(i32) -> i32
+CameraSubtype_0x1C09_Methods	6	(i32, i32) -> nil
+CameraSubtype_0x1C0B_Methods	1	(i32, i32) -> nil
+CameraSubtype_0x1C0B_Methods	2	(i32, i32, i32, i32) -> f32
+CameraSubtype_0x1C0B_Methods	3	eabi
+CameraSubtype_0x1C0B_Methods	4	(i32, i32, i32) -> nil
+CameraSubtype_0x1C0B_Methods	5	(i32) -> i32
+CameraSubtype_0x1C0B_Methods	6	(i32, i32) -> nil
+CameraSubtype_0x1C0C_Methods	1	(i32, i32) -> nil
+CameraSubtype_0x1C0C_Methods	2	(i32, i32, i32, i32) -> f32
+CameraSubtype_0x1C0C_Methods	3	eabi
+CameraSubtype_0x1C0C_Methods	4	(i32, i32, i32) -> nil
+CameraSubtype_0x1C0C_Methods	5	(i32) -> i32
+CameraSubtype_0x1C0C_Methods	6	(i32, i32) -> nil
+CameraSubtype_0x1C0D_Methods	1	(i32, i32) -> nil
+CameraSubtype_0x1C0D_Methods	2	(i32, i32, i32, i32) -> f32
+CameraSubtype_0x1C0D_Methods	3	eabi
+CameraSubtype_0x1C0D_Methods	4	(i32, i32, i32) -> nil
+CameraSubtype_0x1C0D_Methods	5	(i32) -> i32
+CameraSubtype_0x1C0D_Methods	6	(i32, i32) -> nil
+CameraSubtype_0x1C0E_Methods	1	(i32, i32) -> nil
+CameraSubtype_0x1C0E_Methods	2	(i32, i32, i32, i32) -> f32
+CameraSubtype_0x1C0E_Methods	3	eabi
+CameraSubtype_0x1C0E_Methods	4	(i32, i32, i32) -> nil
+CameraSubtype_0x1C0E_Methods	5	(i32) -> i32
+CameraSubtype_0x1C0E_Methods	6	(i32, i32) -> nil
+CameraSubtype_0x1C0F_Methods	1	(i32, i32) -> nil
+CameraSubtype_0x1C0F_Methods	2	(i32, i32, i32, i32) -> f32
+CameraSubtype_0x1C0F_Methods	3	eabi
+CameraSubtype_0x1C0F_Methods	4	(i32, i32, i32) -> nil
+CameraSubtype_0x1C0F_Methods	5	(i32) -> i32
+CameraSubtype_0x1C0F_Methods	6	(i32, i32) -> nil
+CameraSubtype_0xA19_Methods	1	(i32, i32) -> nil
+CameraSubtype_0xA19_Methods	2	(i32, i32, i32, i32) -> f32
+CameraSubtype_0xA19_Methods	3	eabi
+CameraSubtype_0xA19_Methods	4	(i32, i32, i32) -> nil
+CameraSubtype_0xA19_Methods	5	(i32) -> i32
+CameraSubtype_0xA19_Methods	6	(i32, i32) -> nil
+ChunkLoadUtil_Rm2_Methods	1	(i32, i32) -> nil
+ChunkLoadUtil_Rm2_Methods	2	(i32, i32) -> i32
+ChunkLoadUtil_Rm2_Methods	3	(i32, i32) -> i32
+ChunkLoadUtil_Sm2_Methods	1	(i32, i32) -> nil
+ChunkLoadUtil_Sm2_Methods	2	(i32, i32) -> i32
+ChunkLoadUtil_Sm2_Methods	3	(i32, i32) -> i32
+ChunkManager__Methods	1	(i32, i32, i32) -> i32
+ChunkManager__Methods	2	(i32, i32) -> nil
+ChunkRenderingRelated__Methods	2	(i32, i32) -> nil
+ChunkRenderingRelated__Methods	3	(i32, i32, i32) -> nil
+ChunkRenderingRelated__Methods	10	(i32) -> nil
+ChunkRenderingRelated__Methods	11	(i32, i32) -> nil
+ChunkRenderingRelated__Methods	12	(i32, i32) -> nil
+ChunkRenderingRelated__Type0_Methods	2	(i32, i32) -> nil
+ChunkRenderingRelated__Type0_Methods	3	(i32, i32, i32) -> nil
+ChunkRenderingRelated__Type0_Methods	10	(i32) -> nil
+ChunkRenderingRelated__Type0_Methods	11	(i32, i32) -> nil
+ChunkRenderingRelated__Type0_Methods	12	(i32, i32) -> nil
+ChunkRm2Loader_Methods	1	(i32, i32) -> nil
+ChunkRm2Loader_Methods	2	(i32, i32, i32) -> i32
+ChunkRm2Loader_Methods	3	(i32, i32, i32) -> i32
+ChunkRm2Loader_Methods	4	(i32, i32, i32) -> i32
+ChunkRm2Loader_Methods	5	(i32, i32, i32) -> i32
+ChunkRm2Loader_Methods	6	(i32, i32) -> i32
+ChunkRm2Loader_Methods	7	(i32, i32) -> i32
+ChunkRm2Loader_Methods	8	(i32) -> i32
+ChunkRm2Loader_Methods	9	(i32) -> i32
+ChunkSm2Loader_Methods	1	(i32, i32) -> nil
+ChunkSm2Loader_Methods	2	(i32, i32, i32) -> i32
+ChunkSm2Loader_Methods	3	(i32, i32, i32) -> i32
+ChunkSm2Loader_Methods	4	(i32, i32, i32) -> i32
+ChunkSm2Loader_Methods	5	(i32, i32, i32) -> i32
+ChunkSm2Loader_Methods	6	(i32, i32) -> i32
+ChunkSm2Loader_Methods	7	(i32, i32) -> i32
+ChunkSm2Loader_Methods	8	(i32) -> i32
+ChunkSm2Loader_Methods	9	(i32) -> i32
+CodeSectionItemReader_Methods	1	(i32, i32) -> nil
+CodeSectionItemReader_Methods	4	(i32, i32) -> i32
+CodeSectionItemReader_Methods	5	(i32, i32, i32, i32) -> i32
+CodeSectionItemReader_Methods	7	(i32, i32) -> nil
+CodeSectionItemReader_Methods	8	(i32, i32, i32, i32) -> nil
+CodeSfxItem_Methods	1	(i32, i32) -> nil
+CodeSfxItem_Methods	4	(i32, i32) -> i32
+CodeSfxItem_Methods	5	(i32, i32, i32, i32) -> i32
+CodeSfxItem_Methods	7	(i32, i32) -> nil
+CodeSfxItem_Methods	8	(i32, i32, i32, i32) -> nil
+CodeSubSectionReader_Methods	1	(i32, i32) -> nil
+CodeSubSectionReader_Methods	2	(i32, i32, i32, i32) -> nil
+CodeSubSectionReader_Methods	3	(i32, i32, i32, i32) -> nil
+CollisionDataSectionReader_Methods	1	(i32, i32) -> nil
+CollisionDataSectionReader_Methods	2	(i32, i32, i32, i32) -> nil
+CollisionDataSectionReader_Methods	3	(i32, i32, i32, i32) -> nil
+CutsceneReader_Methods	1	(i32, i32) -> nil
+CutsceneReader_Methods	2	(i32, i32, i32, i32) -> nil
+CutsceneReader_Methods	3	(i32, i32, i32, i32) -> nil
+D_002EE4B8	1	(i32, i32) -> nil
+D_002EE4B8	2	(i32) -> nil
+D_002EE4B8	3	(i32, i32) -> nil
+D_002EE4B8	4	(i32, i32) -> nil
+D_002EE4B8	5	(i32) -> nil
+D_002EE530	1	(i32, i32) -> nil
+D_002EE530	2	(i32) -> nil
+D_002EE530	3	(i32, i32) -> nil
+D_002EE530	4	(i32, i32) -> nil
+D_002EE530	5	(i32) -> nil
+D_002EE568	1	(i32, i32) -> nil
+D_002EE568	2	(i32) -> nil
+D_002EE568	3	(i32, i32) -> nil
+D_002EE568	4	(i32, i32) -> nil
+D_002EE568	5	(i32) -> nil
+D_002EE660	1	(i32, i32) -> nil
+D_002EE660	2	(i32) -> nil
+D_002EE660	3	(i32, i32) -> nil
+D_002EE660	4	(i32, i32) -> nil
+D_002EE660	5	(i32) -> nil
+D_002EE698	1	(i32, i32) -> nil
+D_002EE698	2	(i32, i32) -> nil
+D_002EE698	3	(i32, i32) -> nil
+D_002EE698	4	(i32, i32, i32) -> i32
+D_002F0320	1	(i32, i32) -> nil
+D_002F0320	2	(i32, i32, i32) -> nil
+D_002F0380	1	(i32, i32) -> nil
+D_002F0380	2	(i32, i32) -> nil
+D_002F0380	3	(i32, i32) -> nil
+D_002F0380	4	(i32, i32, i32) -> i32
+D_002F21F0	1	(i32, i32) -> nil
+D_002F21F0	2	(i32, i32) -> nil
+D_002F2280	1	(i32, i32) -> nil
+D_002F2280	2	(i32, i32) -> nil
+D_002F2280	3	(i32) -> i32
+D_002F2280	4	(i32) -> nil
+D_002F2280	5	(i32) -> nil
+D_002F2280	7	(i32, i32, i32, i32) -> i32
+D_002F2280	8	(i32, i32, i32, i32) -> nil
+D_002F2280	9	(i32, i32, i32, i32) -> nil
+D_002F2280	10	(i32, i32, i32) -> i32
+D_002F2280	11	(i32, i32) -> i32
+D_002F2280	12	(i32) -> i32
+D_002F2280	13	(i32) -> nil
+D_002F2280	14	(i32, i32) -> nil
+D_002F2280	15	(i32) -> nil
+D_002F2280	16	(i32) -> nil
+D_002F2280	17	eabi
+D_002F2280	18	(i32, i32, i32) -> nil
+D_002F2280	20	(i32, i32, i32) -> nil
+D_002F2280	21	eabi
+D_002F2280	22	(i32, i32) -> nil
+D_002F2460	1	(i32, i32) -> nil
+D_002F2460	2	(i32, i32) -> nil
+D_002F2460	3	(i32) -> i32
+D_002F2460	4	(i32) -> nil
+D_002F2460	5	(i32) -> nil
+D_002F2460	7	(i32, i32, i32, i32) -> i32
+D_002F2460	8	(i32, i32, i32, i32) -> nil
+D_002F2460	9	(i32, i32, i32, i32) -> nil
+D_002F2460	10	(i32, i32, i32) -> i32
+D_002F2460	11	(i32, i32) -> i32
+D_002F2460	12	(i32) -> i32
+D_002F2460	13	(i32) -> nil
+D_002F2460	14	(i32, i32) -> nil
+D_002F2460	15	(i32) -> nil
+D_002F2460	16	(i32) -> nil
+D_002F2460	17	eabi
+D_002F2460	18	(i32, i32, i32) -> nil
+D_002F2460	20	(i32, i32, i32) -> nil
+D_002F2460	21	eabi
+D_002F2460	22	(i32, i32) -> nil
+D_002F2700	1	(i32, i32) -> nil
+D_002F2700	2	(i32, i32) -> nil
+D_002F2700	3	(i32) -> i32
+D_002F2700	4	(i32) -> nil
+D_002F2700	5	(i32) -> nil
+D_002F2700	7	(i32, i32, i32, i32) -> i32
+D_002F2700	8	(i32, i32, i32, i32) -> nil
+D_002F2700	9	(i32, i32, i32, i32) -> nil
+D_002F2700	10	(i32, i32, i32) -> i32
+D_002F2700	11	(i32, i32) -> i32
+D_002F2700	12	(i32) -> i32
+D_002F2700	13	(i32) -> nil
+D_002F2700	14	(i32, i32) -> nil
+D_002F2700	15	(i32) -> nil
+D_002F2700	16	(i32) -> nil
+D_002F2700	17	eabi
+D_002F2700	18	(i32, i32, i32) -> nil
+D_002F2700	20	(i32, i32, i32) -> nil
+D_002F2700	21	eabi
+D_002F2700	22	(i32, i32) -> nil
+D_002F2850	1	(i32, i32) -> nil
+D_002F2850	2	(i32, i32) -> nil
+D_002F2850	3	(i32) -> i32
+D_002F2850	4	(i32) -> nil
+D_002F2850	5	(i32) -> nil
+D_002F2850	7	(i32, i32, i32, i32) -> i32
+D_002F2850	8	(i32, i32, i32, i32) -> nil
+D_002F2850	9	(i32, i32, i32, i32) -> nil
+D_002F2850	10	(i32, i32, i32) -> i32
+D_002F2850	11	(i32, i32) -> i32
+D_002F2850	12	(i32) -> i32
+D_002F2850	13	(i32) -> nil
+D_002F2850	14	(i32, i32) -> nil
+D_002F2850	15	(i32) -> nil
+D_002F2850	16	(i32) -> nil
+D_002F2850	17	eabi
+D_002F2850	18	(i32, i32, i32) -> nil
+D_002F2850	20	(i32, i32, i32) -> nil
+D_002F2850	21	eabi
+D_002F2850	22	(i32, i32) -> nil
+D_002F2AD0	1	(i32, i32) -> nil
+D_002F2AD0	2	(i32, i32) -> nil
+D_002F2AD0	3	(i32) -> i32
+D_002F2AD0	4	(i32) -> nil
+D_002F2AD0	5	(i32) -> nil
+D_002F2AD0	7	(i32, i32, i32, i32) -> i32
+D_002F2AD0	8	(i32, i32, i32, i32) -> nil
+D_002F2AD0	9	(i32, i32, i32, i32) -> nil
+D_002F2AD0	10	(i32, i32, i32) -> i32
+D_002F2AD0	11	(i32, i32) -> i32
+D_002F2AD0	12	(i32) -> i32
+D_002F2AD0	13	(i32) -> nil
+D_002F2AD0	14	(i32, i32) -> nil
+D_002F2AD0	15	(i32) -> nil
+D_002F2AD0	16	(i32) -> nil
+D_002F2AD0	17	eabi
+D_002F2AD0	18	(i32, i32, i32) -> nil
+D_002F2AD0	20	(i32, i32, i32) -> nil
+D_002F2AD0	21	eabi
+D_002F2AD0	22	(i32, i32) -> nil
+D_002F2AD0	23	(i32, i32) -> nil
+D_002F2AD0	24	(i32, i32) -> nil
+D_002F2AD0	25	(i32, i32) -> nil
+D_002F2BA8	1	(i32, i32) -> nil
+D_002F2BA8	2	(i32, i32) -> nil
+D_002F2BA8	3	(i32) -> i32
+D_002F2BA8	4	(i32) -> nil
+D_002F2BA8	5	(i32) -> nil
+D_002F2BA8	7	(i32, i32, i32, i32) -> i32
+D_002F2BA8	8	(i32, i32, i32, i32) -> nil
+D_002F2BA8	9	(i32, i32, i32, i32) -> nil
+D_002F2BA8	10	(i32, i32, i32) -> i32
+D_002F2BA8	11	(i32, i32) -> i32
+D_002F2BA8	12	(i32) -> i32
+D_002F2BA8	13	(i32) -> nil
+D_002F2BA8	14	(i32, i32) -> nil
+D_002F2BA8	15	(i32) -> nil
+D_002F2BA8	16	(i32) -> nil
+D_002F2BA8	17	eabi
+D_002F2BA8	18	(i32, i32, i32) -> nil
+D_002F2BA8	20	(i32, i32, i32) -> nil
+D_002F2BA8	21	eabi
+D_002F2BA8	22	(i32, i32) -> nil
+D_002F2DA8	3	(i32) -> i32
+D_002F2DA8	4	(i32) -> i32
+D_002F2DE0	3	(i32) -> i32
+D_002F2DE0	4	(i32) -> i32
+D_002F2E98	1	(i32, i32) -> nil
+D_002F2E98	2	(i32, i32, i32) -> nil
+D_002F2EB0	1	(i32, i32) -> nil
+D_002F2EB0	2	(i32, i32) -> nil
+D_002F2EB0	3	(i32) -> i32
+D_002F2EB0	4	(i32) -> nil
+D_002F2EB0	5	(i32) -> nil
+D_002F2EB0	7	(i32, i32, i32, i32) -> i32
+D_002F2EB0	8	(i32, i32, i32, i32) -> nil
+D_002F2EB0	9	(i32, i32, i32, i32) -> nil
+D_002F2EB0	10	(i32, i32, i32) -> i32
+D_002F2EB0	11	(i32, i32) -> i32
+D_002F2EB0	12	(i32) -> i32
+D_002F2EB0	13	(i32) -> nil
+D_002F2EB0	14	(i32, i32) -> nil
+D_002F2EB0	15	(i32) -> nil
+D_002F2EB0	16	(i32) -> nil
+D_002F2EB0	17	eabi
+D_002F2EB0	18	(i32, i32, i32) -> nil
+D_002F2EB0	20	(i32, i32, i32) -> nil
+D_002F2EB0	21	eabi
+D_002F2EB0	22	(i32, i32) -> nil
+D_002F2F70	1	(i32, i32) -> i32
+D_002F2F70	2	(i32, i32) -> i32
+D_002F2F70	3	(i32, i32) -> i32
+D_002F2F70	4	(i32, i32) -> i32
+D_002F2F70	5	(i32, i32) -> i32
+D_002F2F70	6	(i32, i32) -> i32
+D_002F2F70	7	(i32, i32) -> nil
+D_002F2F70	9	(i32) -> i32
+D_002F2F70	10	(i32) -> i32
+D_002F2F70	11	(i32) -> i32
+D_002F2F70	12	(i32) -> i32
+D_002F3388	1	(i32) -> nil
+D_002F3388	2	(i32) -> i32
+D_002F3388	3	(i32, i32) -> nil
+D_002F3388	4	(i32, i32, i32) -> nil
+D_002F3388	5	(i32, i32, i32, i32) -> nil
+D_002F3388	6	(i32, i32, i32) -> i32
+D_002F3388	7	eabi
+D_002F3388	8	(i32) -> i32
+D_002F3388	9	(i32, i32) -> i32
+D_002F3388	10	(i32) -> i32
+D_002F3388	11	(i32, i32, i32) -> nil
+D_002F3388	12	(i32, i32) -> nil
+D_002F3388	13	(i32) -> nil
+D_002F3388	14	(i32) -> i32
+D_002F3388	15	(i32) -> i32
+D_002F3388	16	(i32, i32, i32) -> nil
+D_002F3388	17	(i32) -> nil
+D_002F3420	1	(i32) -> nil
+D_002F3420	2	(i32) -> i32
+D_002F3420	3	(i32, i32) -> nil
+D_002F3420	4	(i32, i32, i32) -> nil
+D_002F3420	5	(i32, i32, i32, i32) -> nil
+D_002F3420	6	(i32, i32, i32) -> i32
+D_002F3420	7	eabi
+D_002F3420	8	(i32) -> i32
+D_002F3420	9	(i32, i32) -> i32
+D_002F3420	10	(i32) -> i32
+D_002F3420	11	(i32, i32, i32) -> nil
+D_002F3420	12	(i32, i32) -> nil
+D_002F3420	13	(i32) -> nil
+D_002F3420	14	(i32) -> i32
+D_002F3420	15	(i32) -> i32
+D_002F3420	16	(i32, i32, i32) -> nil
+D_002F3420	17	(i32) -> nil
+D_002F34B8	1	(i32) -> nil
+D_002F34B8	2	(i32) -> i32
+D_002F34B8	3	(i32, i32) -> nil
+D_002F34B8	4	(i32, i32, i32) -> nil
+D_002F34B8	5	(i32, i32, i32, i32) -> nil
+D_002F34B8	6	(i32, i32, i32) -> i32
+D_002F34B8	7	eabi
+D_002F34B8	8	(i32) -> i32
+D_002F34B8	9	(i32, i32) -> i32
+D_002F34B8	10	(i32) -> i32
+D_002F34B8	11	(i32, i32, i32) -> nil
+D_002F34B8	12	(i32, i32) -> nil
+D_002F34B8	13	(i32) -> nil
+D_002F34B8	14	(i32) -> i32
+D_002F34B8	15	(i32) -> i32
+D_002F34B8	16	(i32, i32, i32) -> nil
+D_002F34B8	17	(i32) -> nil
+D_002F3550	1	(i32, i32) -> nil
+D_002F3550	2	(i32, i32) -> nil
+D_002F3550	3	(i32, i32) -> nil
+D_002F3550	4	(i32, i32, i32) -> i32
+D_002F35B0	1	(i32, i32) -> nil
+D_002F35B0	2	(i32, i32) -> nil
+D_002F35B0	3	(i32, i32) -> nil
+D_002F35B0	4	(i32, i32, i32) -> i32
+D_002F3610	1	(i32, i32) -> nil
+D_002F3610	2	(i32, i32) -> nil
+D_002F3610	3	(i32, i32) -> nil
+D_002F3610	4	(i32, i32, i32) -> i32
+D_002F37A0	1	(i32, i32) -> nil
+D_002F37A0	2	(i32, i32) -> nil
+D_002F37A0	3	(i32, i32) -> nil
+D_002F37A0	4	(i32, i32, i32) -> i32
+D_002F37A0	5	(i32, i32, i32, i32) -> nil
+D_002F37A0	6	(i32, i32) -> nil
+D_002F37A0	7	(i32) -> nil
+D_002F37A0	8	(i32) -> nil
+D_002F37A0	9	(i32, i32) -> nil
+D_002F37A0	10	(i32, i32, i32) -> nil
+D_002F37A0	11	(i32, i32, i32) -> nil
+D_002F3808	1	(i32, i32) -> nil
+D_002F3808	2	(i32, i32) -> nil
+D_002F3808	3	(i32, i32) -> nil
+D_002F3808	4	(i32, i32, i32) -> i32
+D_002F3808	5	(i32, i32, i32, i32) -> nil
+D_002F3808	6	(i32, i32) -> nil
+D_002F3808	7	(i32) -> nil
+D_002F3808	8	(i32) -> nil
+D_002F3808	9	(i32, i32) -> nil
+D_002F3808	10	(i32, i32, i32) -> nil
+D_002F3808	11	(i32, i32, i32) -> nil
+D_002F3CB0	1	(i32, i32, i32) -> nil
+D_002F3CB0	2	(i32, i32, i32, i32) -> nil
+D_002F3CB0	3	(i32, i32, i32) -> nil
+D_002F3CB0	4	(i32, i32) -> nil
+D_002F3CB0	5	(i32, i32) -> i32
+D_002F3CB0	6	(i32, i32) -> nil
+D_002F3CB0	8	(i32, i32) -> nil
+D_002F3D00	1	(i32, i32, i32) -> nil
+D_002F3D00	2	(i32, i32, i32, i32) -> nil
+D_002F3D00	3	(i32, i32, i32) -> nil
+D_002F3D00	4	(i32, i32) -> nil
+D_002F3D00	5	(i32, i32) -> i32
+D_002F3D00	6	(i32, i32) -> nil
+D_002F3D00	8	(i32, i32) -> nil
+D_002F3D50	1	(i32, i32, i32) -> nil
+D_002F3D50	2	(i32, i32, i32, i32) -> nil
+D_002F3D50	3	(i32, i32, i32) -> nil
+D_002F3D50	4	(i32, i32) -> nil
+D_002F3D50	5	(i32, i32) -> i32
+D_002F3D50	6	(i32, i32) -> nil
+D_002F3D50	8	(i32, i32) -> nil
+D_002F3DA0	1	(i32, i32, i32) -> nil
+D_002F3DA0	2	(i32, i32, i32, i32) -> nil
+D_002F3DA0	3	(i32, i32, i32) -> nil
+D_002F3DA0	4	(i32, i32) -> nil
+D_002F3DA0	5	(i32, i32) -> i32
+D_002F3DA0	6	(i32, i32) -> nil
+D_002F3DA0	8	(i32, i32) -> nil
+D_002F3DF0	1	(i32, i32, i32) -> nil
+D_002F3DF0	2	(i32, i32, i32, i32) -> nil
+D_002F3DF0	3	(i32, i32, i32) -> nil
+D_002F3DF0	4	(i32, i32) -> nil
+D_002F3DF0	5	(i32, i32) -> i32
+D_002F3DF0	6	(i32, i32) -> nil
+D_002F3DF0	8	(i32, i32) -> nil
+D_002F3E40	1	(i32, i32, i32) -> nil
+D_002F3E40	2	(i32, i32, i32, i32) -> nil
+D_002F3E40	3	(i32, i32, i32) -> nil
+D_002F3E40	4	(i32, i32) -> nil
+D_002F3E40	5	(i32, i32) -> i32
+D_002F3E40	6	(i32, i32) -> nil
+D_002F3E40	8	(i32, i32) -> nil
+D_002F3EE0	1	(i32, i32, i32) -> nil
+D_002F3EE0	2	(i32, i32, i32, i32) -> nil
+D_002F3EE0	3	(i32, i32, i32) -> nil
+D_002F3EE0	4	(i32, i32) -> nil
+D_002F3EE0	5	(i32, i32) -> i32
+D_002F3EE0	6	(i32, i32) -> nil
+D_002F3EE0	8	(i32, i32) -> nil
+D_002F3F30	1	(i32, i32, i32) -> nil
+D_002F3F30	2	(i32, i32, i32, i32) -> nil
+D_002F3F30	3	(i32, i32, i32) -> nil
+D_002F3F30	4	(i32, i32) -> nil
+D_002F3F30	5	(i32, i32) -> i32
+D_002F3F30	6	(i32, i32) -> nil
+D_002F3F30	8	(i32, i32) -> nil
+D_002F3FD0	1	(i32, i32, i32) -> nil
+D_002F3FD0	2	(i32, i32, i32, i32) -> nil
+D_002F3FD0	3	(i32, i32, i32) -> nil
+D_002F3FD0	4	(i32, i32) -> nil
+D_002F3FD0	5	(i32, i32) -> i32
+D_002F3FD0	6	(i32, i32) -> nil
+D_002F3FD0	8	(i32, i32) -> nil
+D_002F4020	1	(i32, i32, i32) -> i32
+D_002F4020	3	(i32, i32, i32) -> nil
+D_002F4020	4	(i32, i32, i32) -> nil
+D_002F4020	5	(i32, i32, i32, i32, i32) -> i32
+D_002F4020	7	(i32, i32, i32) -> i32
+D_002F4020	8	(i32, i32, i32) -> i32
+D_002F4020	9	(i32, i32, i32) -> i32
+D_002F4098	1	(i32, i32, i32) -> nil
+D_002F4098	2	(i32, i32, i32, i32) -> nil
+D_002F4098	3	(i32, i32, i32) -> nil
+D_002F4098	4	(i32, i32) -> nil
+D_002F4098	5	(i32, i32) -> i32
+D_002F4098	6	(i32, i32) -> nil
+D_002F4098	8	(i32, i32) -> nil
+D_002F4138	1	(i32, i32, i32) -> nil
+D_002F4138	2	(i32, i32, i32, i32) -> nil
+D_002F4138	3	(i32, i32, i32) -> nil
+D_002F4138	4	(i32, i32) -> nil
+D_002F4138	5	(i32, i32) -> i32
+D_002F4138	6	(i32, i32) -> nil
+D_002F4138	8	(i32, i32) -> nil
+D_002F4188	1	(i32, i32, i32) -> i32
+D_002F4188	3	(i32, i32, i32) -> nil
+D_002F4188	4	(i32, i32, i32) -> nil
+D_002F4188	5	(i32, i32, i32, i32, i32) -> i32
+D_002F4188	7	(i32, i32, i32) -> i32
+D_002F4188	8	(i32, i32, i32) -> i32
+D_002F4188	9	(i32, i32, i32) -> i32
+D_002F4200	1	(i32, i32, i32) -> nil
+D_002F4200	2	(i32, i32, i32, i32) -> nil
+D_002F4200	3	(i32, i32, i32) -> nil
+D_002F4200	4	(i32, i32) -> nil
+D_002F4200	5	(i32, i32) -> i32
+D_002F4200	6	(i32, i32) -> nil
+D_002F4200	8	(i32, i32) -> nil
+D_002F4250	1	(i32, i32, i32) -> nil
+D_002F4250	2	(i32, i32, i32, i32) -> nil
+D_002F4250	3	(i32, i32, i32) -> nil
+D_002F4250	4	(i32, i32) -> nil
+D_002F4250	5	(i32, i32) -> i32
+D_002F4250	6	(i32, i32) -> nil
+D_002F4250	8	(i32, i32) -> nil
+D_002F42A0	1	(i32, i32, i32) -> nil
+D_002F42A0	2	(i32, i32, i32, i32) -> nil
+D_002F42A0	3	(i32, i32, i32) -> nil
+D_002F42A0	4	(i32, i32) -> nil
+D_002F42A0	5	(i32, i32) -> i32
+D_002F42A0	6	(i32, i32) -> nil
+D_002F42A0	8	(i32, i32) -> nil
+D_002F42F0	1	(i32, i32, i32) -> i32
+D_002F42F0	3	(i32, i32, i32) -> nil
+D_002F42F0	4	(i32, i32, i32) -> nil
+D_002F42F0	5	(i32, i32, i32, i32, i32) -> i32
+D_002F42F0	7	(i32, i32, i32) -> i32
+D_002F42F0	8	(i32, i32, i32) -> i32
+D_002F42F0	9	(i32, i32, i32) -> i32
+D_002F4368	1	(i32, i32, i32) -> nil
+D_002F4368	2	(i32, i32, i32, i32) -> nil
+D_002F4368	3	(i32, i32, i32) -> nil
+D_002F4368	4	(i32, i32) -> nil
+D_002F4368	5	(i32, i32) -> i32
+D_002F4368	6	(i32, i32) -> nil
+D_002F4368	8	(i32, i32) -> nil
+D_002F43B8	1	(i32, i32, i32) -> nil
+D_002F43B8	2	(i32, i32, i32, i32) -> nil
+D_002F43B8	3	(i32, i32, i32) -> nil
+D_002F43B8	4	(i32, i32) -> nil
+D_002F43B8	5	(i32, i32) -> i32
+D_002F43B8	6	(i32, i32) -> nil
+D_002F43B8	8	(i32, i32) -> nil
+D_002F4408	1	(i32, i32, i32) -> nil
+D_002F4408	2	(i32, i32, i32, i32) -> nil
+D_002F4408	3	(i32, i32, i32) -> nil
+D_002F4408	4	(i32, i32) -> nil
+D_002F4408	5	(i32, i32) -> i32
+D_002F4408	6	(i32, i32) -> nil
+D_002F4408	8	(i32, i32) -> nil
+D_002F4458	1	(i32, i32, i32) -> nil
+D_002F4458	2	(i32, i32, i32, i32) -> nil
+D_002F4458	3	(i32, i32, i32) -> nil
+D_002F4458	4	(i32, i32) -> nil
+D_002F4458	5	(i32, i32) -> i32
+D_002F4458	6	(i32, i32) -> nil
+D_002F4458	8	(i32, i32) -> nil
+D_002F44A8	1	(i32, i32, i32) -> nil
+D_002F44A8	2	(i32, i32, i32, i32) -> nil
+D_002F44A8	3	(i32, i32, i32) -> nil
+D_002F44A8	4	(i32, i32) -> nil
+D_002F44A8	5	(i32, i32) -> i32
+D_002F44A8	6	(i32, i32) -> nil
+D_002F44A8	8	(i32, i32) -> nil
+D_002F44F8	1	(i32, i32, i32) -> nil
+D_002F44F8	2	(i32, i32, i32, i32) -> nil
+D_002F44F8	3	(i32, i32, i32) -> nil
+D_002F44F8	4	(i32, i32) -> nil
+D_002F44F8	5	(i32, i32) -> i32
+D_002F44F8	6	(i32, i32) -> nil
+D_002F44F8	8	(i32, i32) -> nil
+D_002F4548	1	(i32, i32, i32) -> nil
+D_002F4548	2	(i32, i32, i32, i32) -> nil
+D_002F4548	3	(i32, i32, i32) -> nil
+D_002F4548	4	(i32, i32) -> nil
+D_002F4548	5	(i32, i32) -> i32
+D_002F4548	6	(i32, i32) -> nil
+D_002F4548	8	(i32, i32) -> nil
+D_002F4598	1	(i32, i32, i32) -> i32
+D_002F4598	3	(i32, i32, i32) -> nil
+D_002F4598	4	(i32, i32, i32) -> nil
+D_002F4598	5	(i32, i32, i32, i32, i32) -> i32
+D_002F4598	7	(i32, i32, i32) -> i32
+D_002F4598	8	(i32, i32, i32) -> i32
+D_002F4598	9	(i32, i32, i32) -> i32
+D_002F4610	1	(i32, i32, i32) -> nil
+D_002F4610	2	(i32, i32, i32, i32) -> nil
+D_002F4610	3	(i32, i32, i32) -> nil
+D_002F4610	4	(i32, i32) -> nil
+D_002F4610	5	(i32, i32) -> i32
+D_002F4610	6	(i32, i32) -> nil
+D_002F4610	8	(i32, i32) -> nil
+D_002F4688	1	(i32, i32) -> nil
+D_002F4688	2	(i32) -> nil
+D_002F4688	3	(i32, i32, i32, i32) -> nil
+D_002F46B0	1	(i32, i32) -> nil
+D_002F46B0	2	(i32) -> nil
+D_002F46B0	3	(i32, i32, i32, i32) -> nil
+D_002F46D8	1	(i32, i32) -> nil
+D_002F46D8	2	(i32) -> nil
+D_002F46D8	3	(i32, i32, i32, i32) -> nil
+D_002F4700	1	(i32, i32, i32) -> nil
+D_002F4700	2	(i32, i32, i32, i32) -> nil
+D_002F4700	3	(i32, i32, i32) -> nil
+D_002F4700	4	(i32, i32) -> nil
+D_002F4700	5	(i32, i32) -> i32
+D_002F4700	6	(i32, i32) -> nil
+D_002F4700	8	(i32, i32) -> nil
+D_002F4750	1	(i32, i32, i32) -> nil
+D_002F4750	2	(i32, i32, i32, i32) -> nil
+D_002F4750	3	(i32, i32, i32) -> nil
+D_002F4750	4	(i32, i32) -> nil
+D_002F4750	5	(i32, i32) -> i32
+D_002F4750	6	(i32, i32) -> nil
+D_002F4750	8	(i32, i32) -> nil
+D_002F4D90	1	(i32, i32) -> nil
+D_002F4D90	2	(i32, i32) -> nil
+D_002F4D90	3	(i32, i32) -> nil
+D_002F4D90	4	(i32, i32, i32) -> i32
+D_002F4D90	5	(i32) -> i32
+D_002F4D90	6	(i32, i32) -> nil
+D_002F4D90	7	(i32, i32, i32) -> nil
+D_002F4D90	8	(i32, i32) -> i32
+D_002F4D90	9	(i32) -> nil
+D_002F4D90	11	(i32) -> nil
+D_002F4D90	12	(i32, i32) -> nil
+D_002F4D90	15	(i32) -> i32
+D_002F4D90	20	(i32) -> nil
+D_002F4D90	21	(i32, i32) -> nil
+D_002F4D90	22	(i32) -> nil
+D_002F4D90	23	(i32, i32) -> i32
+D_002F4D90	24	(i32) -> nil
+D_002F4D90	25	(i32) -> i32
+D_002F4D90	26	eabi
+D_002F4D90	27	eabi
+D_002F4D90	35	(i32) -> nil
+D_002F4D90	36	(i32, i32) -> i32
+D_002F4D90	42	(i32, i32) -> nil
+D_002F4D90	43	(i32, i32) -> nil
+D_002F50A0	1	(i32) -> nil
+D_002F50A0	2	(i32) -> nil
+D_002F50A0	3	(i32) -> nil
+D_002F50A0	4	(i32) -> nil
+D_002F50A0	5	(i32, i32) -> nil
+D_002F50A0	6	(i32, i32) -> nil
+D_002F50A0	7	(i32, i32) -> nil
+D_002F50A0	8	(i32, i32) -> nil
+D_002F50A0	9	(i32, i32) -> nil
+D_002F50A0	10	(i32) -> nil
+D_002F50A0	11	(i32) -> nil
+D_002F50A0	12	(i32, i32) -> nil
+D_002F50A0	13	(i32) -> nil
+D_002F50A0	14	(i32, i32) -> nil
+D_002F5120	1	(i32, i32, i32) -> i32
+D_002F5120	2	(i32, i32) -> i32
+D_002F5120	3	(i32, i32) -> i32
+D_002F5120	4	(i32, i32) -> nil
+D_002F5120	5	(i32, i32) -> nil
+D_002F5120	6	(i32, i32, i32) -> nil
+D_002F5120	8	(i32, i32) -> nil
+D_002F5120	9	(i32, i32) -> nil
+D_002F5180	1	(i32) -> nil
+D_002F5180	2	(i32) -> nil
+D_002F5180	3	(i32) -> nil
+D_002F5180	4	(i32) -> nil
+D_002F5180	5	(i32, i32) -> nil
+D_002F5180	6	(i32, i32) -> nil
+D_002F5180	7	(i32, i32) -> nil
+D_002F5180	8	(i32, i32) -> nil
+D_002F5180	9	(i32, i32) -> nil
+D_002F5180	10	(i32) -> nil
+D_002F5180	11	(i32) -> nil
+D_002F5180	12	(i32, i32) -> nil
+D_002F5180	13	(i32) -> nil
+D_002F5180	14	(i32, i32) -> nil
+D_002F5200	1	(i32) -> i32
+D_002F5200	2	(i32) -> nil
+D_002F5200	3	(i32, i32) -> nil
+D_002F5200	4	(i32, i32) -> nil
+D_002F5200	5	(i32, i32) -> nil
+D_002F5390	1	(i32, i32) -> nil
+D_002F5390	2	(i32, i32, i32, i32) -> nil
+D_002F5390	3	(i32, i32, i32, i32) -> nil
+D_002F53B8	1	(i32) -> nil
+D_002F53B8	2	(i32) -> nil
+D_002F53B8	3	(i32) -> nil
+D_002F53B8	4	(i32) -> nil
+D_002F53B8	5	(i32, i32) -> nil
+D_002F53B8	6	(i32, i32) -> nil
+D_002F53B8	7	(i32, i32) -> nil
+D_002F53B8	8	(i32, i32) -> nil
+D_002F53B8	10	(i32) -> nil
+D_002F53B8	11	(i32) -> nil
+D_002F53B8	12	(i32, i32) -> nil
+D_002F53B8	13	(i32) -> nil
+D_002F53B8	14	(i32, i32) -> nil
+D_002F5438	1	(i32) -> nil
+D_002F5438	2	(i32) -> nil
+D_002F5438	3	(i32) -> nil
+D_002F5438	4	(i32) -> nil
+D_002F5438	5	(i32, i32) -> nil
+D_002F5438	6	(i32, i32) -> nil
+D_002F5438	7	(i32, i32) -> nil
+D_002F5438	8	(i32, i32) -> nil
+D_002F5438	10	(i32) -> nil
+D_002F5438	11	(i32) -> nil
+D_002F5438	12	(i32, i32) -> nil
+D_002F5438	13	(i32) -> nil
+D_002F5438	14	(i32, i32) -> nil
+D_002F54B8	1	(i32, i32) -> nil
+D_002F54B8	2	(i32, i32) -> nil
+D_002F54B8	3	(i32, i32) -> nil
+D_002F54B8	4	(i32, i32, i32) -> i32
+D_002F54B8	5	(i32) -> i32
+D_002F54B8	6	(i32, i32) -> nil
+D_002F54B8	7	(i32, i32, i32) -> nil
+D_002F54B8	8	(i32, i32) -> i32
+D_002F54B8	9	(i32) -> nil
+D_002F54B8	11	(i32) -> nil
+D_002F54B8	12	(i32, i32) -> nil
+D_002F54B8	15	(i32) -> i32
+D_002F54B8	20	(i32) -> nil
+D_002F54B8	21	(i32, i32) -> nil
+D_002F54B8	22	(i32) -> nil
+D_002F54B8	23	(i32, i32) -> i32
+D_002F54B8	24	(i32) -> nil
+D_002F54B8	25	(i32) -> i32
+D_002F54B8	26	eabi
+D_002F54B8	27	eabi
+D_002F54B8	35	(i32) -> nil
+D_002F54B8	36	(i32, i32) -> i32
+D_002F54B8	42	(i32, i32) -> nil
+D_002F54B8	43	(i32, i32) -> nil
+D_002F55B8	2	eabi
+D_002F55B8	3	(i32, i32) -> nil
+D_002F55B8	4	(i32, i32) -> nil
+D_002F55F0	2	eabi
+D_002F55F0	3	(i32, i32) -> nil
+D_002F55F0	4	(i32, i32) -> nil
+D_002F5628	2	eabi
+D_002F5628	3	(i32, i32) -> nil
+D_002F5628	4	(i32, i32) -> nil
+D_002F5660	2	eabi
+D_002F5660	3	(i32, i32) -> nil
+D_002F5660	4	(i32, i32) -> nil
+D_002F5698	2	eabi
+D_002F5698	3	(i32, i32) -> nil
+D_002F5698	4	(i32, i32) -> nil
+D_002F56D0	2	eabi
+D_002F56D0	3	(i32, i32) -> nil
+D_002F56D0	4	(i32, i32) -> nil
+D_002F5AF0	1	(i32, i32) -> nil
+D_002F5AF0	2	(i32) -> nil
+D_002F5AF0	3	(i32, i32) -> nil
+D_002F5AF0	4	(i32, i32) -> nil
+D_002F5AF0	5	(i32, i32) -> nil
+D_002F5AF0	6	(i32, i32) -> nil
+D_002F5AF0	7	(i32, i32) -> nil
+D_002F5C28	1	(i32, i32) -> nil
+D_002F5C28	3	(i32, i32) -> nil
+D_002F5C58	1	(i32, i32) -> nil
+D_002F5C58	2	(i32, i32) -> nil
+D_002F5C78	1	(i32, i32) -> nil
+D_002F5C78	2	(i32, i32) -> nil
+D_002F5CF8	1	(i32, i32) -> nil
+D_002F5D30	1	(i32, i32) -> nil
+D_002F5D48	1	(i32, i32) -> nil
+D_002F5D48	2	(i32, i32) -> nil
+D_002F5D48	3	(i32, i32) -> nil
+D_002F5D48	4	(i32, i32, i32) -> i32
+D_002F5F28	1	(i32, i32) -> nil
+D_002F6010	1	(i32, i32) -> nil
+D_002F6010	2	(i32, i32) -> nil
+D_002F6010	3	(i32, i32) -> nil
+D_002F6010	4	(i32, i32, i32) -> i32
+D_002F6010	5	(i32) -> i32
+D_002F6010	6	(i32, i32) -> nil
+D_002F6010	7	(i32, i32, i32) -> nil
+D_002F6010	8	(i32, i32) -> i32
+D_002F6010	9	(i32) -> nil
+D_002F6010	11	(i32) -> nil
+D_002F6010	12	(i32, i32) -> nil
+D_002F6010	15	(i32) -> i32
+D_002F6010	20	(i32) -> nil
+D_002F6010	21	(i32, i32) -> nil
+D_002F6010	22	(i32) -> nil
+D_002F6010	23	(i32, i32) -> i32
+D_002F6010	24	(i32) -> nil
+D_002F6010	25	(i32) -> i32
+D_002F6010	26	eabi
+D_002F6010	27	eabi
+D_002F6010	35	(i32) -> nil
+D_002F6010	36	(i32, i32) -> i32
+D_002F6010	42	(i32, i32) -> nil
+D_002F6010	43	(i32, i32) -> nil
+D_002F68D0	3	(i32) -> nil
+D_002F68D0	4	(i32, i32) -> nil
+D_002F68D0	5	(i32) -> nil
+D_002F68D0	6	(i32) -> nil
+D_002F68D0	8	(i32) -> nil
+D_002F68D0	9	(i32) -> nil
+D_002F68D0	10	(i32, i32) -> nil
+D_002F68D0	12	(i32, i32) -> nil
+D_002F68D0	13	(i32) -> nil
+D_002F68D0	14	(i32, i32) -> nil
+D_002F68D0	18	(i32, i32, i32) -> i32
+D_002F6CB0	1	(i32, i32) -> nil
+D_002F6CB0	3	(i32, i32) -> nil
+D_002F6CB0	4	(i32) -> nil
+D_002F6CB0	5	(i32) -> nil
+D_002F6CB0	6	(i32, i32) -> nil
+D_002F6CB0	7	(i32, i32) -> nil
+D_002F6CB0	8	(i32, i32, i32) -> nil
+D_002F6D08	3	(i32, i32) -> nil
+D_002F6D08	4	(i32) -> nil
+D_002F6D08	5	(i32) -> nil
+D_002F6D08	6	(i32, i32) -> nil
+D_002F6D08	7	(i32, i32) -> nil
+D_002F6D08	8	(i32, i32, i32) -> nil
+D_002F6D60	1	(i32, i32, i32) -> nil
+D_002F6D60	2	eabi
+D_002F6D60	3	(i32, i32) -> nil
+D_002F6D60	4	(i32, i32) -> nil
+D_002F6EA0	1	(i32, i32, i32) -> nil
+D_002F6EA0	2	eabi
+D_002F6EA0	3	(i32, i32) -> nil
+D_002F6EA0	4	(i32, i32) -> nil
+D_002F6ED0	1	(i32, i32) -> nil
+D_002F6ED0	2	(i32, i32) -> nil
+D_002F6ED0	3	(i32, i32) -> nil
+D_002F6ED0	4	(i32) -> nil
+D_002F6ED0	5	(i32) -> nil
+D_002F6ED0	6	(i32, i32) -> nil
+D_002F6ED0	7	(i32, i32) -> nil
+D_002F6ED0	8	(i32, i32, i32) -> nil
+D_002F6ED0	9	(i32, i32) -> nil
+D_002F6F80	2	(i32) -> nil
+D_002F6F80	3	(i32, i32, i32) -> nil
+D_002F6F80	4	(i32, i32) -> nil
+D_002F9B90	1	(i32, i32) -> nil
+D_002F9B90	2	(i32, i32) -> nil
+D_002F9B90	3	(i32, i32) -> nil
+D_002F9B90	4	(i32, i32, i32) -> i32
+D_002F9B90	5	(i32) -> i32
+D_002F9B90	6	(i32, i32) -> nil
+D_002F9B90	7	(i32, i32, i32) -> nil
+D_002F9B90	8	(i32, i32) -> i32
+D_002F9B90	9	(i32) -> nil
+D_002F9B90	11	(i32) -> nil
+D_002F9B90	12	(i32, i32) -> nil
+D_002F9B90	15	(i32) -> i32
+D_002F9B90	20	(i32) -> nil
+D_002F9B90	21	(i32, i32) -> nil
+D_002F9B90	22	(i32) -> nil
+D_002F9B90	23	(i32, i32) -> i32
+D_002F9B90	24	(i32) -> nil
+D_002F9B90	25	(i32) -> i32
+D_002F9B90	26	eabi
+D_002F9B90	27	eabi
+D_002F9B90	35	(i32) -> nil
+D_002F9B90	36	(i32, i32) -> i32
+D_002F9B90	42	(i32, i32) -> nil
+D_002F9B90	43	(i32, i32) -> nil
+D_002FBC00	1	(i32, i32) -> nil
+D_002FBC00	2	(i32, i32, i32, i32) -> nil
+D_002FBC00	3	(i32, i32, i32, i32) -> nil
+D_002FBE38	1	(i32, i32) -> nil
+D_002FBE38	2	(i32, i32, i32, i32) -> nil
+D_002FBE38	3	(i32, i32, i32, i32) -> nil
+D_002FBE60	1	(i32, i32) -> nil
+D_002FBE60	2	(i32, i32, i32, i32) -> nil
+D_002FBE60	3	(i32, i32, i32, i32) -> nil
+D_002FC430	1	(i32, i32) -> nil
+D_002FC430	2	(i32, i32) -> nil
+D_002FC430	3	(i32, i32) -> nil
+D_002FC430	4	(i32, i32, i32) -> i32
+D_002FC430	5	(i32) -> i32
+D_002FC430	6	(i32, i32) -> nil
+D_002FC430	7	(i32, i32, i32) -> nil
+D_002FC430	8	(i32, i32) -> i32
+D_002FC430	9	(i32) -> nil
+D_002FC430	11	(i32) -> nil
+D_002FC430	12	(i32, i32) -> nil
+D_002FC430	15	(i32) -> i32
+D_002FC430	20	(i32) -> nil
+D_002FC430	21	(i32, i32) -> nil
+D_002FC430	22	(i32) -> nil
+D_002FC430	23	(i32, i32) -> i32
+D_002FC430	24	(i32) -> nil
+D_002FC430	25	(i32) -> i32
+D_002FC430	26	eabi
+D_002FC430	27	eabi
+D_002FC430	35	(i32) -> nil
+D_002FC430	36	(i32, i32) -> i32
+D_002FC430	42	(i32, i32) -> nil
+D_002FC430	43	(i32, i32) -> nil
+D_002FC538	5	eabi
+D_002FC538	10	(i32, i32) -> i32
+D_002FC538	14	(i32) -> i32
+D_002FC5C8	4	(i32, i32) -> i32
+D_002FC5C8	5	eabi
+D_002FC5C8	6	(i32, i32, i32) -> i32
+D_002FC5C8	7	(i32, i32, i32, i32) -> i32
+D_002FC5C8	10	(i32, i32) -> i32
+D_002FC5C8	14	(i32) -> i32
+D_002FC658	5	eabi
+D_002FC658	10	(i32, i32) -> i32
+D_002FC658	14	(i32) -> i32
+D_002FC658	17	eabi
+D_002FC700	5	eabi
+D_002FC700	10	(i32, i32) -> i32
+D_002FC700	14	(i32) -> i32
+D_002FC700	17	eabi
+D_002FCEC8	1	(i32, i32) -> nil
+D_002FCEC8	3	(i32, i32) -> nil
+D_002FD268	1	(i32, i32) -> nil
+D_002FD268	2	(i32, i32, i32) -> nil
+D_002FF950	1	(i32, i32) -> nil
+D_00301058	1	(i32, i32) -> nil
+D_00301058	2	(i32, i32) -> nil
+D_00301058	3	(i32, i32) -> nil
+D_00301058	4	(i32, i32, i32) -> i32
+D_00301058	5	(i32) -> i32
+D_00301058	6	(i32, i32) -> nil
+D_00301058	7	(i32, i32, i32) -> nil
+D_00301058	8	(i32, i32) -> i32
+D_00301058	9	(i32) -> nil
+D_00301058	11	(i32) -> nil
+D_00301058	12	(i32, i32) -> nil
+D_00301058	15	(i32) -> i32
+D_00301058	18	(i32, i32, i32, i32, i32) -> i32
+D_00301058	19	(i32, i32) -> nil
+D_00301058	20	(i32) -> nil
+D_00301058	21	(i32, i32) -> nil
+D_00301058	22	(i32) -> nil
+D_00301058	23	(i32, i32) -> i32
+D_00301058	24	(i32) -> nil
+D_00301058	25	(i32) -> i32
+D_00301058	26	eabi
+D_00301058	27	eabi
+D_00301058	35	(i32) -> nil
+D_00301058	36	(i32, i32) -> i32
+D_00301058	42	(i32, i32) -> nil
+D_00301058	43	(i32, i32) -> nil
+D_00301318	1	(i32, i32) -> nil
+D_00302178	2	(i32, i32, i32, i32) -> f32
+D_00302178	3	(i32, i32, i32) -> f32
+D_00302178	4	(i32, i32) -> i32
+D_00302898	1	(i32, i32, i32) -> i32
+D_00302898	3	(i32, i32, i32) -> nil
+D_00302898	4	(i32, i32, i32) -> nil
+D_00302898	5	(i32, i32, i32, i32, i32) -> i32
+D_00302898	7	(i32, i32, i32) -> i32
+D_00302898	8	(i32, i32, i32) -> i32
+D_00302898	9	(i32, i32, i32) -> i32
+D_00302910	1	(i32, i32, i32) -> i32
+D_00302910	3	(i32, i32, i32) -> nil
+D_00302910	4	(i32, i32, i32) -> nil
+D_00302910	5	(i32, i32, i32, i32, i32) -> i32
+D_00302910	7	(i32, i32, i32) -> i32
+D_00302910	8	(i32, i32, i32) -> i32
+D_00302910	9	(i32, i32, i32) -> i32
+D_00302AA0	1	(i32, i32, i32) -> i32
+D_00302AA0	3	(i32, i32, i32) -> nil
+D_00302AA0	4	(i32, i32, i32) -> nil
+D_00302AA0	5	(i32, i32, i32, i32, i32) -> i32
+D_00302AA0	7	(i32, i32, i32) -> i32
+D_00302AA0	8	(i32, i32, i32) -> i32
+D_00302AA0	9	(i32, i32, i32) -> i32
+D_00302B18	1	(i32, i32, i32) -> i32
+D_00302B18	3	(i32, i32, i32) -> nil
+D_00302B18	4	(i32, i32, i32) -> nil
+D_00302B18	5	(i32, i32, i32, i32, i32) -> i32
+D_00302B18	7	(i32, i32, i32) -> i32
+D_00302B18	8	(i32, i32, i32) -> i32
+D_00302B18	9	(i32, i32, i32) -> i32
+D_00302B90	1	(i32, i32, i32) -> i32
+D_00302B90	3	(i32, i32, i32) -> nil
+D_00302B90	4	(i32, i32, i32) -> nil
+D_00302B90	5	(i32, i32, i32, i32, i32) -> i32
+D_00302B90	7	(i32, i32, i32) -> i32
+D_00302B90	8	(i32, i32, i32) -> i32
+D_00302B90	9	(i32, i32, i32) -> i32
+D_00302C08	1	(i32) -> nil
+D_00302C08	2	(i32) -> nil
+D_00302C08	3	(i32) -> nil
+D_00302C08	4	(i32) -> nil
+D_00302C08	5	(i32, i32) -> nil
+D_00302C08	6	(i32, i32) -> nil
+D_00302C08	7	(i32, i32) -> nil
+D_00302C08	8	(i32, i32) -> nil
+D_00302C08	10	(i32) -> nil
+D_00302C08	11	(i32) -> nil
+D_00302C08	12	(i32, i32) -> nil
+D_00302C08	13	(i32) -> nil
+D_00302C08	14	(i32, i32) -> nil
+D_00302C88	1	(i32) -> nil
+D_00302C88	2	(i32) -> nil
+D_00302C88	3	(i32) -> nil
+D_00302C88	4	(i32) -> nil
+D_00302C88	5	(i32, i32) -> nil
+D_00302C88	6	(i32, i32) -> nil
+D_00302C88	7	(i32, i32) -> nil
+D_00302C88	8	(i32, i32) -> nil
+D_00302C88	9	(i32, i32) -> nil
+D_00302C88	10	(i32) -> nil
+D_00302C88	11	(i32) -> nil
+D_00302C88	12	(i32, i32) -> nil
+D_00302C88	13	(i32) -> nil
+D_00302C88	14	(i32, i32) -> nil
+D_00302D08	1	(i32) -> nil
+D_00302D08	2	(i32) -> nil
+D_00302D08	3	(i32) -> nil
+D_00302D08	4	(i32) -> nil
+D_00302D08	5	(i32, i32) -> nil
+D_00302D08	6	(i32, i32) -> nil
+D_00302D08	7	(i32, i32) -> nil
+D_00302D08	8	(i32, i32) -> nil
+D_00302D08	10	(i32) -> nil
+D_00302D08	11	(i32) -> nil
+D_00302D08	12	(i32, i32) -> nil
+D_00302D08	13	(i32) -> nil
+D_00302D08	14	(i32, i32) -> nil
+D_00302D88	1	(i32) -> nil
+D_00302D88	2	(i32) -> nil
+D_00302D88	3	(i32) -> nil
+D_00302D88	4	(i32) -> nil
+D_00302D88	5	(i32, i32) -> nil
+D_00302D88	6	(i32, i32) -> nil
+D_00302D88	7	(i32, i32) -> nil
+D_00302D88	8	(i32, i32) -> nil
+D_00302D88	9	(i32, i32) -> nil
+D_00302D88	10	(i32) -> nil
+D_00302D88	11	(i32) -> nil
+D_00302D88	12	(i32, i32) -> nil
+D_00302D88	13	(i32) -> nil
+D_00302D88	14	(i32, i32) -> nil
+D_00302E88	1	(i32) -> nil
+D_00302E88	2	(i32) -> nil
+D_00302E88	3	(i32) -> nil
+D_00302E88	4	(i32) -> nil
+D_00302E88	5	(i32, i32) -> nil
+D_00302E88	6	(i32, i32) -> nil
+D_00302E88	7	(i32, i32) -> nil
+D_00302E88	8	(i32, i32) -> nil
+D_00302E88	10	(i32) -> nil
+D_00302E88	11	(i32) -> nil
+D_00302E88	12	(i32, i32) -> nil
+D_00302E88	13	(i32) -> nil
+D_00302E88	14	(i32, i32) -> nil
+D_00302F08	2	(i32, i32, i32) -> nil
+D_00302F30	1	(i32, i32, i32) -> nil
+D_00302F30	2	(i32, i32, i32, i32) -> nil
+D_00302F30	3	(i32, i32, i32) -> nil
+D_00302F30	4	(i32, i32) -> nil
+D_00302F30	5	(i32, i32) -> i32
+D_00302F30	6	(i32, i32) -> nil
+D_00302F30	8	(i32, i32) -> nil
+D_00302F80	1	(i32, i32, i32) -> i32
+D_00302F80	3	(i32, i32, i32) -> nil
+D_00302F80	4	(i32, i32, i32) -> nil
+D_00302F80	5	(i32, i32, i32, i32, i32) -> i32
+D_00302F80	7	(i32, i32, i32) -> i32
+D_00302F80	8	(i32, i32, i32) -> i32
+D_00302F80	9	(i32, i32, i32) -> i32
+D_00302FF8	1	(i32) -> nil
+D_00302FF8	2	(i32) -> nil
+D_00302FF8	3	(i32) -> nil
+D_00302FF8	4	(i32) -> nil
+D_00302FF8	5	(i32, i32) -> nil
+D_00302FF8	6	(i32, i32) -> nil
+D_00302FF8	7	(i32, i32) -> nil
+D_00302FF8	8	(i32, i32) -> nil
+D_00302FF8	10	(i32) -> nil
+D_00302FF8	11	(i32) -> nil
+D_00302FF8	12	(i32, i32) -> nil
+D_00302FF8	13	(i32) -> nil
+D_00302FF8	14	(i32, i32) -> nil
+D_003030B8	1	(i32) -> nil
+D_003030B8	2	(i32) -> nil
+D_003030B8	3	(i32) -> nil
+D_003030B8	4	(i32) -> nil
+D_003030B8	5	(i32, i32) -> nil
+D_003030B8	6	(i32, i32) -> nil
+D_003030B8	7	(i32, i32) -> nil
+D_003030B8	8	(i32, i32) -> nil
+D_003030B8	10	(i32) -> nil
+D_003030B8	11	(i32) -> nil
+D_003030B8	12	(i32, i32) -> nil
+D_003030B8	13	(i32) -> nil
+D_003030B8	14	(i32, i32) -> nil
+D_00303138	1	(i32) -> nil
+D_00303138	2	(i32) -> nil
+D_00303138	3	(i32) -> nil
+D_00303138	4	(i32) -> nil
+D_00303138	5	(i32, i32) -> nil
+D_00303138	6	(i32, i32) -> nil
+D_00303138	7	(i32, i32) -> nil
+D_00303138	8	(i32, i32) -> nil
+D_00303138	10	(i32) -> nil
+D_00303138	11	(i32) -> nil
+D_00303138	12	(i32, i32) -> nil
+D_00303138	13	(i32) -> nil
+D_00303138	14	(i32, i32) -> nil
+D_003031B8	1	(i32) -> nil
+D_003031B8	2	(i32) -> nil
+D_003031B8	3	(i32) -> nil
+D_003031B8	4	(i32) -> nil
+D_003031B8	5	(i32, i32) -> nil
+D_003031B8	6	(i32, i32) -> nil
+D_003031B8	7	(i32, i32) -> nil
+D_003031B8	8	(i32, i32) -> nil
+D_003031B8	10	(i32) -> nil
+D_003031B8	11	(i32) -> nil
+D_003031B8	12	(i32, i32) -> nil
+D_003031B8	13	(i32) -> nil
+D_003031B8	14	(i32, i32) -> nil
+D_00303268	1	(i32) -> nil
+D_00303268	2	(i32) -> nil
+D_00303268	3	(i32) -> nil
+D_00303268	4	(i32) -> nil
+D_00303268	5	(i32, i32) -> nil
+D_00303268	6	(i32, i32) -> nil
+D_00303268	7	(i32, i32) -> nil
+D_00303268	8	(i32, i32) -> nil
+D_00303268	10	(i32) -> nil
+D_00303268	11	(i32) -> nil
+D_00303268	12	(i32, i32) -> nil
+D_00303268	13	(i32) -> nil
+D_00303268	14	(i32, i32) -> nil
+D_00303610	1	(i32, i32) -> nil
+D_00304208	1	(i32, i32, i32) -> i32
+D_00304208	2	(i32, i32) -> nil
+D_00304558	1	(i32, i32) -> nil
+D_00304558	2	(i32) -> nil
+D_00304558	3	(i32, i32) -> nil
+D_00304558	4	(i32, i32, i32, i32) -> nil
+D_00304588	1	(i32, i32) -> nil
+D_00304588	2	(i32) -> nil
+D_00304588	3	(i32, i32) -> nil
+D_00304588	4	(i32, i32, i32, i32) -> nil
+D_003045B8	1	(i32, i32) -> nil
+D_003045B8	2	(i32) -> nil
+D_003045B8	3	(i32, i32) -> nil
+D_003045B8	4	(i32, i32, i32, i32) -> nil
+D_003045E8	1	(i32, i32) -> nil
+D_003045E8	2	(i32) -> nil
+D_003045E8	3	(i32, i32) -> nil
+D_003045E8	4	(i32, i32, i32, i32) -> nil
+D_00304618	1	(i32, i32) -> nil
+D_00304618	2	(i32) -> nil
+D_00304618	3	(i32, i32) -> nil
+D_00304618	4	(i32, i32, i32, i32) -> nil
+D_00304648	1	(i32, i32) -> nil
+D_00304648	2	(i32) -> nil
+D_00304648	3	(i32, i32) -> nil
+D_00304648	4	(i32, i32, i32, i32) -> nil
+D_00304678	1	(i32, i32) -> nil
+D_00304678	2	(i32) -> nil
+D_00304678	3	(i32, i32) -> nil
+D_00304678	4	(i32, i32, i32, i32) -> nil
+D_003046A8	1	(i32, i32) -> nil
+D_003046A8	2	(i32) -> nil
+D_003046A8	3	(i32, i32) -> nil
+D_003046A8	4	(i32, i32, i32, i32) -> nil
+D_003046D8	1	(i32, i32) -> nil
+D_003046D8	2	(i32) -> nil
+D_003046D8	3	(i32, i32) -> nil
+D_003046D8	4	(i32, i32, i32, i32) -> nil
+D_00304708	1	(i32, i32) -> nil
+D_00304708	2	(i32) -> nil
+D_00304708	3	(i32, i32) -> nil
+D_00304708	4	(i32, i32, i32, i32) -> nil
+D_00304738	1	(i32, i32) -> nil
+D_00304738	2	(i32) -> nil
+D_00304738	3	(i32, i32) -> nil
+D_00304738	4	(i32, i32, i32, i32) -> nil
+D_00304BE8	1	(i32, i32) -> nil
+D_00304BE8	2	(i32, i32) -> nil
+D_00304BE8	3	(i32, i32) -> nil
+D_00304BE8	4	(i32, i32, i32) -> i32
+D_00304BE8	7	(i32) -> nil
+D_00304BE8	11	(i32, i32, i32) -> nil
+D_00304C30	1	(i32, i32) -> nil
+D_00304C30	2	(i32, i32) -> nil
+D_00304C30	3	(i32, i32) -> nil
+D_00304C30	4	(i32, i32, i32) -> i32
+D_00304C30	11	(i32, i32, i32) -> nil
+D_00304CA0	1	(i32, i32) -> nil
+D_00304CA0	2	(i32, i32, i32) -> nil
+D_00304CA0	3	(i32) -> nil
+D_00304CA0	4	(i32, i32, i32, i32) -> nil
+D_00304CA0	5	(i32, i32) -> nil
+D_00304CA0	6	eabi
+D_00304CA0	7	(i32, i32) -> nil
+D_00304CA0	8	(i32, i32, i32) -> i32
+D_00304CF0	1	(i32, i32) -> nil
+D_00304CF0	2	(i32, i32, i32) -> nil
+D_00304CF0	3	(i32, i32, i32) -> nil
+D_00304CF0	4	eabi
+D_00304CF0	5	(i32, i32, i32) -> i32
+D_00304CF0	6	(i32) -> i32
+D_00304D30	1	(i32, i32) -> nil
+D_00304D30	2	(i32) -> nil
+D_00304D30	3	(i32, i32) -> nil
+D_00304D30	4	(i32, i32) -> f32
+D_00304D30	5	(i32, i32, i32) -> i32
+D_00304D68	1	(i32, i32) -> nil
+D_00304D68	2	(i32, i32, i32) -> nil
+D_00304D68	3	(i32, i32, i32) -> nil
+D_00304D68	4	eabi
+D_00304D68	5	(i32, i32, i32) -> i32
+D_00304D68	6	(i32) -> i32
+D_00304DA8	1	(i32, i32) -> nil
+D_00304DA8	2	(i32, i32, i32) -> nil
+D_00304DA8	3	(i32, i32, i32) -> nil
+D_00304DA8	4	eabi
+D_00304DA8	5	(i32, i32, i32) -> i32
+D_00304DA8	6	(i32) -> i32
+D_00304DA8	7	(i32, i32, i32) -> nil
+D_00304DF0	1	(i32, i32) -> nil
+D_00304DF0	2	(i32) -> nil
+D_00304DF0	3	(i32, i32) -> nil
+D_00304DF0	4	(i32, i32) -> f32
+D_00304DF0	5	(i32, i32, i32) -> i32
+D_00305148	1	(i32, i32) -> nil
+D_00305148	2	(i32, i32) -> nil
+D_00305148	3	(i32, i32) -> nil
+D_00305148	4	(i32, i32, i32) -> i32
+D_00305148	11	(i32, i32, i32) -> nil
+D_00305208	1	(i32, i32) -> nil
+D_00305208	2	(i32) -> nil
+D_00305208	3	(i32, i32) -> nil
+D_00305208	4	(i32, i32) -> f32
+D_00305208	5	(i32, i32, i32) -> i32
+D_00305240	1	(i32, i32) -> nil
+D_00305240	2	(i32, i32, i32) -> nil
+D_00305240	3	(i32, i32, i32) -> nil
+D_00305240	4	eabi
+D_00305240	5	(i32, i32, i32) -> i32
+D_00305240	6	(i32) -> i32
+D_003052E0	1	(i32, i32) -> nil
+D_003052E0	2	(i32, i32, i32) -> nil
+D_003052F8	1	(i32, i32) -> nil
+D_003052F8	2	(i32, i32, i32) -> nil
+D_00305310	1	(i32, i32) -> nil
+D_00305310	2	(i32, i32, i32) -> nil
+D_00305310	3	(i32) -> nil
+D_00305310	4	(i32, i32, i32, i32) -> nil
+D_00305310	5	(i32, i32) -> nil
+D_00305310	6	eabi
+D_00305310	7	(i32, i32) -> nil
+D_00305310	8	(i32, i32, i32) -> i32
+D_00305440	1	(i32, i32) -> nil
+D_00305440	2	(i32, i32) -> nil
+D_00305440	3	(i32, i32) -> nil
+D_00305440	4	(i32, i32, i32) -> i32
+D_00305440	5	(i32) -> i32
+D_00305440	6	(i32, i32) -> nil
+D_00305440	7	(i32, i32, i32) -> nil
+D_00305440	8	(i32, i32) -> i32
+D_00305440	9	(i32) -> nil
+D_00305440	11	eabi
+D_00305440	12	(i32) -> nil
+D_00305440	13	(i32) -> nil
+D_00305440	14	(i32, i32) -> i32
+D_00305440	15	(i32) -> i32
+D_00305440	17	(i32, i32) -> nil
+D_00305440	20	(i32) -> nil
+D_00305440	21	(i32, i32) -> nil
+D_00305440	22	(i32) -> nil
+D_00305440	23	(i32, i32) -> i32
+D_00305440	24	(i32) -> nil
+D_00305440	25	(i32) -> i32
+D_00305440	26	eabi
+D_00305440	27	eabi
+D_00305440	35	(i32) -> nil
+D_00305440	36	(i32, i32) -> i32
+D_00305440	42	(i32, i32) -> nil
+D_00305440	43	(i32, i32) -> nil
+D_003054D8	1	(i32, i32) -> nil
+D_003054D8	2	(i32, i32) -> nil
+D_003054D8	3	(i32, i32) -> nil
+D_003054D8	4	(i32, i32, i32) -> i32
+D_003054D8	5	(i32) -> i32
+D_003054D8	6	(i32, i32) -> nil
+D_003054D8	7	(i32, i32, i32) -> nil
+D_003054D8	8	(i32, i32) -> i32
+D_003054D8	9	(i32) -> nil
+D_003054D8	11	(i32) -> nil
+D_003054D8	12	(i32) -> nil
+D_003054D8	13	(i32) -> nil
+D_003054D8	14	(i32, i32) -> i32
+D_003054D8	15	(i32) -> i32
+D_003054D8	17	(i32, i32) -> nil
+D_003054D8	20	(i32) -> nil
+D_003054D8	21	(i32, i32) -> nil
+D_003054D8	22	(i32) -> nil
+D_003054D8	23	(i32, i32) -> i32
+D_003054D8	24	(i32) -> nil
+D_003054D8	25	(i32) -> i32
+D_003054D8	26	eabi
+D_003054D8	27	eabi
+D_003054D8	35	(i32) -> nil
+D_003054D8	36	(i32, i32) -> i32
+D_003054D8	42	(i32, i32) -> nil
+D_003054D8	43	(i32, i32) -> nil
+D_00305570	1	(i32, i32) -> nil
+D_00305570	2	(i32, i32) -> nil
+D_00305570	3	(i32, i32) -> nil
+D_00305570	4	(i32, i32, i32) -> i32
+D_00305570	5	(i32) -> i32
+D_00305570	6	(i32, i32) -> nil
+D_00305570	7	(i32, i32, i32) -> nil
+D_00305570	8	(i32, i32) -> i32
+D_00305570	9	(i32) -> nil
+D_00305570	11	(i32) -> nil
+D_00305570	12	(i32) -> nil
+D_00305570	13	(i32) -> nil
+D_00305570	15	(i32) -> i32
+D_00305570	17	(i32, i32) -> nil
+D_00305570	20	(i32) -> nil
+D_00305570	21	(i32, i32) -> nil
+D_00305570	22	(i32) -> nil
+D_00305570	23	(i32, i32) -> i32
+D_00305570	24	(i32) -> nil
+D_00305570	25	(i32) -> i32
+D_00305570	26	eabi
+D_00305570	27	eabi
+D_00305570	35	(i32) -> nil
+D_00305570	36	(i32, i32) -> i32
+D_00305570	42	(i32, i32) -> nil
+D_00305570	43	(i32, i32) -> nil
+D_00305608	1	(i32, i32) -> nil
+D_00305608	2	(i32, i32) -> nil
+D_00305608	3	(i32, i32) -> nil
+D_00305608	4	(i32, i32, i32) -> i32
+D_00305608	5	(i32) -> i32
+D_00305608	6	(i32, i32) -> nil
+D_00305608	7	(i32, i32, i32) -> nil
+D_00305608	8	(i32, i32) -> i32
+D_00305608	9	(i32) -> nil
+D_00305608	11	(i32) -> nil
+D_00305608	12	(i32, i32) -> nil
+D_00305608	15	(i32) -> i32
+D_00305608	20	(i32) -> nil
+D_00305608	21	(i32, i32) -> nil
+D_00305608	22	(i32) -> nil
+D_00305608	23	(i32, i32) -> i32
+D_00305608	24	(i32) -> nil
+D_00305608	25	(i32) -> i32
+D_00305608	26	eabi
+D_00305608	27	eabi
+D_00305608	35	(i32) -> nil
+D_00305608	36	(i32, i32) -> i32
+D_00305608	42	(i32, i32) -> nil
+D_00305608	43	(i32, i32) -> nil
+D_003062D0	2	(i32, i32, i32, i32) -> i32
+D_003062D0	3	(i32, i32, i32) -> i32
+D_003062D0	4	(i32) -> nil
+D_003062D0	5	(i32) -> nil
+D_003062D0	7	(i32) -> i32
+D_003062D0	8	(i32) -> i32
+D_003062D0	9	(i32) -> i32
+D_003062D0	10	(i32) -> i32
+D_003062D0	12	(i32) -> i32
+D_003062D0	13	(i32) -> i32
+D_00306348	1	(i32) -> i32
+D_00306348	2	(i32) -> nil
+D_00306348	3	(i32, i32) -> nil
+D_00306348	4	(i32, i32) -> nil
+D_00306348	5	(i32, i32) -> nil
+D_003063A0	1	(i32, i32, i32) -> i32
+D_003063A0	3	(i32, i32, i32) -> nil
+D_003063A0	4	(i32, i32, i32) -> nil
+D_003063A0	5	(i32, i32, i32, i32, i32) -> i32
+D_003063A0	7	(i32, i32, i32) -> i32
+D_003063A0	8	(i32, i32, i32) -> i32
+D_003063A0	9	(i32, i32, i32) -> i32
+D_00306418	1	(i32) -> i32
+D_00306418	2	(i32) -> nil
+D_00306418	3	(i32, i32) -> nil
+D_00306418	4	(i32, i32) -> nil
+D_00306418	5	(i32, i32) -> nil
+D_00306470	1	(i32, i32, i32) -> i32
+D_00306470	2	(i32, i32) -> i32
+D_00306470	3	(i32, i32) -> i32
+D_00306470	4	(i32, i32) -> nil
+D_00306470	5	(i32, i32) -> nil
+D_00306470	6	(i32, i32, i32) -> nil
+D_00306470	8	(i32, i32) -> nil
+D_00306470	9	(i32, i32) -> nil
+D_003064C8	1	(i32, i32, i32) -> nil
+D_003064C8	2	(i32, i32, i32, i32) -> nil
+D_003064C8	3	(i32, i32, i32) -> nil
+D_003064C8	4	(i32, i32) -> nil
+D_003064C8	5	(i32, i32) -> i32
+D_003064C8	6	(i32, i32) -> nil
+D_003064C8	8	(i32, i32) -> nil
+D_00306570	1	(i32, i32, i32) -> i32
+D_00306570	2	(i32, i32) -> i32
+D_00306570	3	(i32, i32) -> i32
+D_00306570	4	(i32, i32) -> nil
+D_00306570	5	(i32, i32) -> nil
+D_00306570	6	(i32, i32, i32) -> nil
+D_00306570	8	(i32, i32) -> nil
+D_00306570	9	(i32, i32) -> nil
+D_003065C8	2	(i32, i32, i32, i32) -> i32
+D_003065C8	3	(i32, i32, i32) -> i32
+D_003065C8	4	(i32) -> nil
+D_003065C8	5	(i32) -> nil
+D_003065C8	7	(i32) -> i32
+D_003065C8	8	(i32) -> i32
+D_003065C8	9	(i32) -> i32
+D_003065C8	10	(i32) -> i32
+D_003065C8	12	(i32) -> i32
+D_003065C8	13	(i32) -> i32
+D_00306640	1	(i32) -> i32
+D_00306640	2	(i32) -> nil
+D_00306640	3	(i32, i32) -> nil
+D_00306640	4	(i32, i32) -> nil
+D_00306640	5	(i32, i32) -> nil
+D_00306698	1	(i32) -> i32
+D_00306698	2	(i32) -> nil
+D_00306698	3	(i32, i32) -> nil
+D_00306698	4	(i32, i32) -> nil
+D_00306698	5	(i32, i32) -> nil
+D_003066F0	1	(i32, i32) -> nil
+D_003066F0	2	(i32, i32) -> nil
+D_003066F0	3	(i32) -> nil
+D_003066F0	5	(i32, i32) -> nil
+D_003066F0	6	(i32, i32) -> nil
+D_00306930	1	(i32, i32, i32) -> nil
+D_00306930	2	(i32, i32, i32, i32) -> nil
+D_00306930	3	(i32, i32, i32) -> nil
+D_00306930	4	(i32, i32) -> nil
+D_00306930	5	(i32, i32) -> i32
+D_00306930	6	(i32, i32) -> nil
+D_00306930	8	(i32, i32) -> nil
+D_003069F0	1	(i32, i32) -> nil
+D_003069F0	2	(i32, i32, i32) -> i32
+D_003069F0	3	(i32, i32, i32) -> i32
+D_003069F0	4	(i32, i32, i32) -> i32
+D_003069F0	5	(i32, i32, i32) -> i32
+D_003069F0	6	(i32, i32) -> i32
+D_003069F0	7	(i32, i32) -> i32
+D_003069F0	8	(i32) -> i32
+D_003069F0	9	(i32) -> i32
+D_00306A70	1	(i32, i32) -> nil
+D_00306A70	2	(i32, i32) -> nil
+D_00306A70	3	(i32) -> i32
+D_00306A70	4	(i32, i32) -> nil
+D_00306A70	5	(i32) -> nil
+D_00306AA8	1	(i32, i32) -> nil
+D_00306AA8	2	(i32, i32) -> nil
+D_00306AA8	3	(i32) -> i32
+D_00306AA8	4	(i32, i32) -> nil
+D_00306AA8	5	(i32) -> nil
+D_00306B88	1	(i32, i32) -> nil
+D_00306B88	2	(i32, i32) -> nil
+D_00306B88	3	(i32) -> i32
+D_00306B88	4	(i32, i32) -> nil
+D_00306B88	5	(i32) -> nil
+D_00306BC0	1	(i32, i32) -> nil
+D_00306BC0	2	(i32, i32) -> nil
+D_00306BC0	3	(i32) -> i32
+D_00306BC0	4	(i32, i32) -> nil
+D_00306BC0	5	(i32) -> nil
+D_00306CE8	1	(i32) -> i32
+D_00306CE8	2	(i32) -> i32
+D_00306CE8	4	(i32) -> i32
+D_00306CE8	5	(i32) -> nil
+D_00306CE8	6	(i32) -> nil
+D_00306CE8	7	(i32) -> nil
+D_00306CE8	8	(i32) -> i32
+D_00306CE8	9	(i32) -> nil
+D_00307018	1	(i32, i32) -> nil
+D_00307018	2	(i32, i32, i32, i32) -> i32
+D_00307018	3	(i32, i32, i32) -> nil
+D_00307018	4	(i32, i32, i32) -> i32
+D_00307018	5	(i32) -> nil
+D_00307018	6	(i32) -> i32
+D_00307018	7	(i32) -> i32
+D_00307018	8	(i32) -> i32
+D_00307018	9	(i32) -> i32
+D_00307018	10	(i32) -> nil
+D_00307018	11	(i32) -> nil
+D_00307018	12	(i32, i32) -> nil
+D_00307018	13	(i32, i32) -> nil
+D_00307018	14	(i32, i32) -> nil
+D_00307018	15	(i32, i32) -> nil
+D_00307018	16	(i32, i32) -> nil
+D_00307018	17	(i32, i32) -> nil
+D_00307018	18	(i32, i32) -> nil
+D_00307018	19	(i32, i32) -> nil
+D_00307018	20	(i32, i32) -> nil
+D_00307018	21	(i32, i32) -> nil
+D_00307018	22	(i32, i32) -> nil
+D_00307018	23	(i32, i32) -> nil
+D_00307018	24	(i32, i32) -> nil
+D_00307018	25	(i32, i32) -> nil
+D_00307018	26	(i32, i64) -> nil
+D_00307018	27	(i32, i32) -> nil
+D_00307018	28	(i32, i32) -> nil
+D_00307018	29	(i32, i32) -> nil
+D_00307018	30	(i32, i64) -> nil
+D_00307018	31	(i32, i32) -> nil
+D_00307018	32	(i32, i32) -> nil
+D_00307018	33	eabi
+EventCaller_interface_	1	(i32, i32) -> nil
+EventCaller_interface_	2	(i32, i32, i32) -> nil
+Font_Methods	2	(i32) -> nil
+Font_Methods	3	(i32, i32, i32) -> nil
+Font_Methods	4	(i32, i32) -> nil
+GameArchivesReader_Methods	1	(i32, i32) -> nil
+GameArchivesReader_Methods	2	(i32) -> nil
+GameArchivesReader_Methods	3	(i32, i32) -> nil
+GameArchivesReader_Methods	4	(i32, i32) -> nil
+GameArchivesReader_Methods	5	(i32, i32) -> nil
+GameArchivesReader_Methods	6	(i32, i32) -> nil
+GameArchivesReader_Methods	7	(i32, i32) -> nil
+GameMovieController_Methods	1	(i32) -> i32
+GameMovieController_Methods	2	(i32) -> i32
+GameMovieController_Methods	4	(i32) -> i32
+GameMovieController_Methods	5	(i32) -> nil
+GameMovieController_Methods	6	(i32) -> nil
+GameMovieController_Methods	7	(i32) -> nil
+GameMovieController_Methods	8	(i32) -> i32
+GameMovieController_Methods	9	(i32) -> nil
+GameNode_Methods	1	(i32, i32) -> nil
+GameNode_Methods	2	(i32, i32) -> nil
+GameNode_Methods	3	(i32, i32) -> nil
+GameNode_Methods	4	(i32, i32, i32) -> i32
+GameNode_Methods	5	(i32) -> i32
+GameNode_Methods	6	(i32, i32) -> nil
+GameNode_Methods	7	(i32, i32, i32) -> nil
+GameNode_Methods	8	(i32, i32) -> i32
+GameNode_Methods	9	(i32) -> nil
+GameNode_Methods	11	(i32) -> nil
+GameNode_Methods	12	(i32, i32) -> nil
+GameNode_Methods	15	(i32) -> i32
+GameNode_Methods	20	(i32) -> nil
+GameNode_Methods	21	(i32, i32) -> nil
+GameNode_Methods	22	(i32) -> nil
+GameNode_Methods	23	(i32, i32) -> i32
+GameNode_Methods	24	(i32) -> nil
+GameNode_Methods	25	(i32) -> i32
+GameNode_Methods	26	eabi
+GameNode_Methods	27	eabi
+GameNode_Methods	35	(i32) -> nil
+GameNode_Methods	36	(i32, i32) -> i32
+GameNode_Methods	42	(i32, i32) -> nil
+GameNode_Methods	43	(i32, i32) -> nil
+GameObjectResourceTable_Methods	1	(i32, i32) -> nil
+GameObjectResourceTable_Methods	2	(i32) -> nil
+GameObjectResourceTable_Methods	3	(i32, i32) -> nil
+GameObjectResourceTable_Methods	4	(i32, i32, i32, i32) -> nil
+GamePadController_Methods	2	eabi
+GamePadController_Methods	4	(i32, i32) -> nil
+GamePadController_Methods	5	(i32) -> nil
+GamePadController_Methods	6	(i32) -> nil
+GameRendererController_Methods	3	(i32) -> nil
+GameRendererController_Methods	4	(i32, i32) -> nil
+GameRendererController_Methods	5	(i32) -> nil
+GameRendererController_Methods	6	(i32) -> nil
+GameRendererController_Methods	8	(i32) -> nil
+GameRendererController_Methods	9	(i32) -> nil
+GameRendererController_Methods	10	(i32, i32) -> nil
+GameRendererController_Methods	12	(i32, i32) -> nil
+GameRendererController_Methods	13	(i32) -> nil
+GameRendererController_Methods	14	(i32, i32) -> nil
+GameRendererController_Methods	18	(i32, i32, i32) -> i32
+GameResourceManagerPrototype_Methods	1	(i32, i32, i32) -> i32
+GameResourceManagerPrototype_Methods	2	(i32, i32, i32, i32, i32) -> i32
+GameResourceManagerPrototype_Methods	3	(i32, i32, i32, i32) -> i32
+GameResourceManagerPrototype_Methods	4	(i32, i32, i32, i32) -> i32
+GameResourceManagerPrototype_Methods	7	(i32, i32, i32) -> nil
+GameResourceManagerPrototype_Methods	8	(i32, i32, i32, i32, i32) -> i32
+GameResourceManager_Methods	1	(i32, i32, i32) -> i32
+GameResourceManager_Methods	2	(i32, i32, i32, i32, i32) -> i32
+GameResourceManager_Methods	3	(i32, i32, i32, i32) -> i32
+GameResourceManager_Methods	4	(i32, i32, i32, i32) -> i32
+GameResourceManager_Methods	7	(i32, i32, i32) -> nil
+GameResourceManager_Methods	8	(i32, i32, i32, i32, i32) -> i32
+GameResourcesPrototype_Methods	2	(i32, i32) -> nil
+GameResources_Methods	2	(i32, i32) -> nil
+GraphicsSectionItem_Methods	1	(i32, i32) -> nil
+GraphicsSectionItem_Methods	4	(i32, i32) -> i32
+GraphicsSectionItem_Methods	5	(i32, i32, i32, i32) -> i32
+GraphicsSectionItem_Methods	7	(i32, i32) -> nil
+GraphicsSectionItem_Methods	8	(i32, i32, i32, i32) -> nil
+GraphicsSectionReader_Methods	1	(i32, i32) -> nil
+GraphicsSectionReader_Methods	2	(i32, i32, i32, i32) -> nil
+GraphicsSectionReader_Methods	3	(i32, i32, i32, i32) -> nil
+HeaderScript_methods	1	(i32, i32) -> nil
+HeaderScript_methods	2	(i32) -> i32
+HeaderScript_methods	3	(i32, i32) -> nil
+HoverboardVehicle_Methods	1	(i32) -> nil
+HoverboardVehicle_Methods	2	(i32) -> i32
+HoverboardVehicle_Methods	3	(i32, i32) -> nil
+HoverboardVehicle_Methods	4	(i32, i32, i32) -> nil
+HoverboardVehicle_Methods	5	(i32, i32, i32, i32) -> nil
+HoverboardVehicle_Methods	6	(i32, i32, i32) -> i32
+HoverboardVehicle_Methods	7	eabi
+HoverboardVehicle_Methods	8	(i32) -> i32
+HoverboardVehicle_Methods	9	(i32, i32) -> i32
+HoverboardVehicle_Methods	10	(i32) -> i32
+HoverboardVehicle_Methods	11	(i32, i32, i32) -> nil
+HoverboardVehicle_Methods	12	(i32, i32) -> nil
+HoverboardVehicle_Methods	13	(i32) -> nil
+HoverboardVehicle_Methods	14	(i32) -> i32
+HoverboardVehicle_Methods	15	(i32) -> i32
+HoverboardVehicle_Methods	16	(i32, i32, i32) -> nil
+HoverboardVehicle_Methods	17	(i32) -> nil
+HumiliskateVehicle_Methods	1	(i32) -> nil
+HumiliskateVehicle_Methods	2	(i32) -> i32
+HumiliskateVehicle_Methods	3	(i32, i32) -> nil
+HumiliskateVehicle_Methods	4	(i32, i32, i32) -> nil
+HumiliskateVehicle_Methods	5	(i32, i32, i32, i32) -> nil
+HumiliskateVehicle_Methods	6	(i32, i32, i32) -> i32
+HumiliskateVehicle_Methods	7	eabi
+HumiliskateVehicle_Methods	8	(i32) -> i32
+HumiliskateVehicle_Methods	9	(i32, i32) -> i32
+HumiliskateVehicle_Methods	10	(i32) -> i32
+HumiliskateVehicle_Methods	11	(i32, i32, i32) -> nil
+HumiliskateVehicle_Methods	12	(i32, i32) -> nil
+HumiliskateVehicle_Methods	13	(i32) -> nil
+HumiliskateVehicle_Methods	14	(i32) -> i32
+HumiliskateVehicle_Methods	15	(i32) -> i32
+HumiliskateVehicle_Methods	16	(i32, i32, i32) -> nil
+HumiliskateVehicle_Methods	17	(i32) -> nil
+InstanceContextUnkParent_methods	1	(i32, i32) -> nil
+InstanceContextUnkParent_methods	2	(i32) -> nil
+InstanceContextUnkParent_methods	3	(i32) -> i32
+InstanceContextUnkParent_methods	4	(i32) -> i32
+InstanceContextUnkParent_methods	5	(i32) -> nil
+InstanceContext_methods	1	(i32, i32) -> nil
+InstanceContext_methods	2	(i32) -> i32
+InstanceContext_methods	3	(i32) -> i32
+InstanceContext_methods	4	(i32) -> i32
+InstanceContext_methods	5	(i32) -> nil
+InstanceCreationHelperBase_Methods	1	(i32, i32) -> nil
+InstanceCreationHelperPlayableCharacter_Methods	1	(i32, i32) -> nil
+InstanceCreationHelperPlayableCharacter_Methods	2	(i32, i32) -> nil
+InstanceCreationHelperType1_Methods	1	(i32, i32) -> nil
+InstanceCreationHelperType1_Methods	2	(i32, i32) -> nil
+InstanceCreationHelperType2_Methods	1	(i32, i32) -> nil
+InstanceCreationHelperType2_Methods	2	(i32, i32) -> nil
+InstanceCreationHelperType3_Methods	1	(i32, i32) -> nil
+InstanceCreationHelperType3_Methods	2	(i32, i32) -> nil
+InstanceCreationHelperType4_Methods	1	(i32, i32) -> nil
+InstanceCreationHelperType4_Methods	2	(i32, i32) -> nil
+InstanceCreationHelperType5_Methods	1	(i32, i32) -> nil
+InstanceCreationHelperType5_Methods	2	(i32, i32) -> nil
+InstanceCreationHelperType6_Methods	1	(i32, i32) -> nil
+InstanceCreationHelperType6_Methods	2	(i32, i32) -> nil
+InstanceCreationHelperType7_Methods	1	(i32, i32) -> nil
+InstanceCreationHelperType7_Methods	2	(i32, i32) -> nil
+InstanceCreationHelperType8_Methods	1	(i32, i32) -> nil
+InstanceCreationHelperType8_Methods	2	(i32, i32) -> nil
+InstanceNodeBase_Methods	1	(i32, i32) -> nil
+InstanceNodeBase_Methods	2	(i32, i32) -> nil
+InstanceNodeBase_Methods	3	(i32, i32) -> nil
+InstanceNodeBase_Methods	4	(i32, i32, i32) -> i32
+InstanceNodeBase_Methods	5	(i32) -> i32
+InstanceNodeBase_Methods	6	(i32, i32) -> nil
+InstanceNodeBase_Methods	7	(i32, i32, i32) -> nil
+InstanceNodeBase_Methods	8	(i32, i32) -> i32
+InstanceNodeBase_Methods	9	(i32) -> nil
+InstanceNodeBase_Methods	11	(i32) -> nil
+InstanceNodeBase_Methods	12	(i32, i32) -> nil
+InstanceNodeBase_Methods	15	(i32) -> i32
+InstanceNodeBase_Methods	20	(i32) -> nil
+InstanceNodeBase_Methods	21	(i32, i32) -> nil
+InstanceNodeBase_Methods	22	(i32) -> nil
+InstanceNodeBase_Methods	23	(i32, i32) -> i32
+InstanceNodeBase_Methods	24	(i32) -> nil
+InstanceNodeBase_Methods	25	(i32) -> i32
+InstanceNodeBase_Methods	26	eabi
+InstanceNodeBase_Methods	27	eabi
+InstanceNodeBase_Methods	35	(i32) -> nil
+InstanceNodeBase_Methods	36	(i32, i32) -> i32
+InstanceNodeBase_Methods	42	(i32, i32) -> nil
+InstanceNodeBase_Methods	43	(i32, i32) -> nil
+InstanceNodePrototype_Methods	1	(i32, i32) -> nil
+InstanceNodePrototype_Methods	2	(i32, i32) -> nil
+InstanceNodePrototype_Methods	3	(i32, i32) -> nil
+InstanceNodePrototype_Methods	4	(i32, i32, i32) -> i32
+InstanceNodePrototype_Methods	5	(i32) -> i32
+InstanceNodePrototype_Methods	6	(i32, i32) -> nil
+InstanceNodePrototype_Methods	7	(i32, i32, i32) -> nil
+InstanceNodePrototype_Methods	8	(i32, i32) -> i32
+InstanceNodePrototype_Methods	9	(i32) -> nil
+InstanceNodePrototype_Methods	11	(i32) -> nil
+InstanceNodePrototype_Methods	12	(i32, i32) -> nil
+InstanceNodePrototype_Methods	15	(i32) -> i32
+InstanceNodePrototype_Methods	18	(i32, i32, i32, i32, i32) -> i32
+InstanceNodePrototype_Methods	19	(i32, i32) -> nil
+InstanceNodePrototype_Methods	20	(i32) -> nil
+InstanceNodePrototype_Methods	21	(i32, i32) -> nil
+InstanceNodePrototype_Methods	22	(i32) -> nil
+InstanceNodePrototype_Methods	23	(i32, i32) -> i32
+InstanceNodePrototype_Methods	24	(i32) -> nil
+InstanceNodePrototype_Methods	25	(i32) -> i32
+InstanceNodePrototype_Methods	26	eabi
+InstanceNodePrototype_Methods	27	eabi
+InstanceNodePrototype_Methods	35	(i32) -> nil
+InstanceNodePrototype_Methods	36	(i32, i32) -> i32
+InstanceNodePrototype_Methods	42	(i32, i32) -> nil
+InstanceNodePrototype_Methods	43	(i32, i32) -> nil
+InstanceNodeType0_Methods	1	(i32, i32) -> nil
+InstanceNodeType0_Methods	2	(i32, i32) -> nil
+InstanceNodeType0_Methods	3	(i32, i32) -> nil
+InstanceNodeType0_Methods	4	(i32, i32, i32) -> i32
+InstanceNodeType0_Methods	5	(i32) -> i32
+InstanceNodeType0_Methods	6	(i32, i32) -> nil
+InstanceNodeType0_Methods	7	(i32, i32, i32) -> nil
+InstanceNodeType0_Methods	8	(i32, i32) -> i32
+InstanceNodeType0_Methods	9	(i32) -> nil
+InstanceNodeType0_Methods	11	(i32) -> nil
+InstanceNodeType0_Methods	12	(i32, i32) -> nil
+InstanceNodeType0_Methods	13	(i32, i32) -> nil
+InstanceNodeType0_Methods	15	(i32) -> i32
+InstanceNodeType0_Methods	18	(i32, i32, i32, i32, i32) -> i32
+InstanceNodeType0_Methods	19	(i32, i32) -> nil
+InstanceNodeType0_Methods	20	(i32) -> nil
+InstanceNodeType0_Methods	21	(i32, i32) -> nil
+InstanceNodeType0_Methods	22	(i32) -> nil
+InstanceNodeType0_Methods	23	(i32, i32) -> i32
+InstanceNodeType0_Methods	24	(i32) -> nil
+InstanceNodeType0_Methods	25	(i32) -> i32
+InstanceNodeType0_Methods	26	eabi
+InstanceNodeType0_Methods	27	eabi
+InstanceNodeType0_Methods	28	(i32, i32, i32, i32) -> i32
+InstanceNodeType0_Methods	29	(i32, i32, i32, i32) -> i32
+InstanceNodeType0_Methods	30	(i32, i32, i32, i32) -> i32
+InstanceNodeType0_Methods	31	(i32, i32, i32, i32) -> i32
+InstanceNodeType0_Methods	32	(i32, i32, i32, i32) -> nil
+InstanceNodeType0_Methods	34	(i32, i32) -> nil
+InstanceNodeType0_Methods	35	(i32, i32) -> nil
+InstanceNodeType0_Methods	36	(i32, i32) -> i32
+InstanceNodeType0_Methods	37	(i32, i32, i32) -> i32
+InstanceNodeType0_Methods	38	(i32, i32, i32) -> i32
+InstanceNodeType0_Methods	39	(i32, i32, i32) -> i32
+InstanceNodeType0_Methods	40	(i32) -> i32
+InstanceNodeType0_Methods	41	(i32) -> i32
+InstanceNodeType0_Methods	42	(i32, i32) -> nil
+InstanceNodeType0_Methods	43	(i32, i32) -> nil
+InstanceNodeType0_Methods	44	(i32) -> nil
+InstanceNodeType8_Methods	1	(i32, i32) -> nil
+InstanceNodeType8_Methods	2	(i32, i32) -> nil
+InstanceNodeType8_Methods	3	(i32, i32) -> nil
+InstanceNodeType8_Methods	4	(i32, i32, i32) -> i32
+InstanceNodeType8_Methods	5	(i32) -> i32
+InstanceNodeType8_Methods	6	(i32, i32) -> nil
+InstanceNodeType8_Methods	7	(i32, i32, i32) -> nil
+InstanceNodeType8_Methods	8	(i32, i32) -> i32
+InstanceNodeType8_Methods	9	(i32) -> nil
+InstanceNodeType8_Methods	11	(i32) -> nil
+InstanceNodeType8_Methods	12	(i32, i32) -> nil
+InstanceNodeType8_Methods	15	(i32) -> i32
+InstanceNodeType8_Methods	20	(i32) -> nil
+InstanceNodeType8_Methods	21	(i32, i32) -> nil
+InstanceNodeType8_Methods	22	(i32) -> nil
+InstanceNodeType8_Methods	23	(i32, i32) -> i32
+InstanceNodeType8_Methods	24	(i32) -> nil
+InstanceNodeType8_Methods	25	(i32) -> i32
+InstanceNodeType8_Methods	26	eabi
+InstanceNodeType8_Methods	27	eabi
+InstanceNodeType8_Methods	35	(i32) -> nil
+InstanceNodeType8_Methods	36	(i32, i32) -> i32
+InstanceNodeType8_Methods	42	(i32, i32) -> nil
+InstanceNodeType8_Methods	43	(i32, i32) -> nil
+InstancePropsHolderBase_Methods	1	(i32, i32) -> i32
+InstancePropsHolderBase_Methods	2	(i32, i32) -> i32
+InstancePropsHolderBase_Methods	3	(i32, i32) -> i32
+InstancePropsHolderBase_Methods	4	(i32, i32) -> i32
+InstancePropsHolderBase_Methods	5	(i32, i32) -> i32
+InstancePropsHolderBase_Methods	6	(i32, i32) -> i32
+InstancePropsHolderBase_Methods	7	(i32, i32) -> nil
+InstancePropsHolderBase_Methods	9	(i32) -> i32
+InstancePropsHolderBase_Methods	10	(i32) -> i32
+InstancePropsHolderBase_Methods	11	(i32) -> i32
+InstancePropsHolderBase_Methods	12	(i32) -> i32
+InstanceSectionItem_Methods	1	(i32, i32) -> nil
+InstanceSectionItem_Methods	4	(i32, i32) -> i32
+InstanceSectionItem_Methods	5	(i32, i32, i32, i32) -> i32
+InstanceSectionItem_Methods	7	(i32, i32) -> nil
+InstanceSectionItem_Methods	8	(i32, i32, i32, i32) -> nil
+ItemInterface_methods	1	(i32, i32) -> nil
+ItemInterface_methods	4	(i32, i32) -> i32
+ItemInterface_methods	5	(i32, i32, i32, i32) -> i32
+ItemInterface_methods	7	(i32, i32) -> nil
+ItemInterface_methods	8	(i32, i32, i32, i32) -> nil
+ItemReaderInterface_methods	1	(i32, i32) -> nil
+ItemReaderInterface_methods	2	(i32, i32) -> nil
+ItemReaderInterface_methods	3	(i32) -> i32
+ItemReaderInterface_methods	4	(i32, i32) -> nil
+ItemReaderInterface_methods	5	(i32) -> nil
+LightBase_Methods	1	(i32, i32) -> nil
+LightBase_Methods	6	(i32) -> i32
+LightBase_Methods	8	(i32, i32, i32, i32, i32, i32) -> nil
+LightBase_Methods	10	(i32, i32) -> nil
+MajorScript_methods	1	(i32, i32) -> nil
+MajorScript_methods	3	(i32, i32) -> nil
+MiniBigBoi_Methods	2	(i32, i32, i32, i32) -> f32
+MiniBigBoi_Methods	3	(i32, i32, i32) -> f32
+MiniBigBoi_Methods	4	(i32, i32) -> i32
+ObjectEventCaller_Methods	1	(i32, i32) -> nil
+ObjectEventCaller_Methods	2	(i32, i32, i32) -> nil
+ObjectInstanceContextBase_Methods	1	(i32, i32) -> nil
+ObjectInstanceContextBase_Methods	2	(i32, i32) -> nil
+ObjectInstanceContextBase_Methods	3	(i32) -> i32
+ObjectInstanceContextBase_Methods	4	(i32) -> nil
+ObjectInstanceContextBase_Methods	5	(i32) -> nil
+ObjectInstanceContextBase_Methods	7	(i32, i32, i32, i32) -> i32
+ObjectInstanceContextBase_Methods	8	(i32, i32, i32, i32) -> nil
+ObjectInstanceContextBase_Methods	9	(i32, i32, i32, i32) -> nil
+ObjectInstanceContextBase_Methods	10	(i32, i32, i32) -> i32
+ObjectInstanceContextBase_Methods	11	(i32, i32) -> i32
+ObjectInstanceContextBase_Methods	12	(i32) -> i32
+ObjectInstanceContextBase_Methods	13	(i32) -> nil
+ObjectInstanceContextBase_Methods	14	(i32, i32) -> nil
+ObjectInstanceContextBase_Methods	15	(i32) -> nil
+ObjectInstanceContextBase_Methods	16	(i32) -> nil
+ObjectInstanceContextBase_Methods	17	eabi
+ObjectInstanceContextBase_Methods	18	(i32, i32, i32) -> nil
+ObjectInstanceContextBase_Methods	20	(i32, i32, i32) -> nil
+ObjectInstanceContextBase_Methods	21	eabi
+ObjectInstanceContextBase_Methods	22	(i32, i32) -> nil
+ObjectInstanceContextType7_Methods	1	(i32, i32) -> nil
+ObjectInstanceContextType7_Methods	2	(i32, i32) -> nil
+ObjectInstanceContextType7_Methods	3	(i32) -> i32
+ObjectInstanceContextType7_Methods	4	(i32) -> nil
+ObjectInstanceContextType7_Methods	5	(i32) -> nil
+ObjectInstanceContextType7_Methods	7	(i32, i32, i32, i32) -> i32
+ObjectInstanceContextType7_Methods	8	(i32, i32, i32, i32) -> nil
+ObjectInstanceContextType7_Methods	9	(i32, i32, i32, i32) -> nil
+ObjectInstanceContextType7_Methods	10	(i32, i32, i32) -> i32
+ObjectInstanceContextType7_Methods	11	(i32, i32) -> i32
+ObjectInstanceContextType7_Methods	12	(i32) -> i32
+ObjectInstanceContextType7_Methods	13	(i32) -> nil
+ObjectInstanceContextType7_Methods	14	(i32, i32) -> nil
+ObjectInstanceContextType7_Methods	15	(i32) -> nil
+ObjectInstanceContextType7_Methods	16	(i32) -> nil
+ObjectInstanceContextType7_Methods	17	eabi
+ObjectInstanceContextType7_Methods	18	(i32, i32, i32) -> nil
+ObjectInstanceContextType7_Methods	20	(i32, i32, i32) -> nil
+ObjectInstanceContextType7_Methods	21	eabi
+ObjectInstanceContextType7_Methods	22	(i32, i32) -> nil
+ObjectInstanceContextType8_Methods	1	(i32, i32) -> nil
+ObjectInstanceContextType8_Methods	2	(i32, i32) -> nil
+ObjectInstanceContextType8_Methods	3	(i32) -> i32
+ObjectInstanceContextType8_Methods	4	(i32) -> nil
+ObjectInstanceContextType8_Methods	5	(i32) -> nil
+ObjectInstanceContextType8_Methods	7	(i32, i32, i32, i32) -> i32
+ObjectInstanceContextType8_Methods	8	(i32, i32, i32, i32) -> nil
+ObjectInstanceContextType8_Methods	9	(i32, i32, i32, i32) -> nil
+ObjectInstanceContextType8_Methods	10	(i32, i32, i32) -> i32
+ObjectInstanceContextType8_Methods	11	(i32, i32) -> i32
+ObjectInstanceContextType8_Methods	12	(i32) -> i32
+ObjectInstanceContextType8_Methods	13	(i32) -> nil
+ObjectInstanceContextType8_Methods	14	(i32, i32) -> nil
+ObjectInstanceContextType8_Methods	15	(i32) -> nil
+ObjectInstanceContextType8_Methods	16	(i32) -> nil
+ObjectInstanceContextType8_Methods	17	eabi
+ObjectInstanceContextType8_Methods	18	(i32, i32, i32) -> nil
+ObjectInstanceContextType8_Methods	20	(i32, i32, i32) -> nil
+ObjectInstanceContextType8_Methods	21	eabi
+ObjectInstanceContextType8_Methods	22	(i32, i32) -> nil
+OgiNode_Methods	1	(i32, i32) -> nil
+OgiNode_Methods	2	(i32, i32) -> nil
+OgiNode_Methods	3	(i32, i32) -> nil
+OgiNode_Methods	4	(i32, i32, i32) -> i32
+OgiNode_Methods	5	(i32) -> i32
+OgiNode_Methods	6	(i32, i32) -> nil
+OgiNode_Methods	7	(i32, i32, i32) -> nil
+OgiNode_Methods	8	(i32, i32) -> i32
+OgiNode_Methods	9	(i32) -> nil
+OgiNode_Methods	11	(i32) -> nil
+OgiNode_Methods	12	(i32, i32) -> nil
+OgiNode_Methods	15	(i32) -> i32
+OgiNode_Methods	20	(i32) -> nil
+OgiNode_Methods	21	(i32, i32) -> nil
+OgiNode_Methods	22	(i32) -> nil
+OgiNode_Methods	23	(i32, i32) -> i32
+OgiNode_Methods	24	(i32) -> nil
+OgiNode_Methods	25	(i32) -> i32
+OgiNode_Methods	26	eabi
+OgiNode_Methods	27	eabi
+OgiNode_Methods	35	(i32) -> nil
+OgiNode_Methods	36	(i32, i32) -> i32
+OgiNode_Methods	42	(i32, i32) -> nil
+OgiNode_Methods	43	(i32, i32) -> nil
+PlayableCharacterNode_Methods	1	(i32, i32) -> nil
+PlayableCharacterNode_Methods	2	(i32, i32) -> nil
+PlayableCharacterNode_Methods	3	(i32, i32) -> nil
+PlayableCharacterNode_Methods	4	(i32, i32, i32) -> i32
+PlayableCharacterNode_Methods	5	(i32) -> i32
+PlayableCharacterNode_Methods	6	(i32, i32) -> nil
+PlayableCharacterNode_Methods	7	(i32, i32, i32) -> nil
+PlayableCharacterNode_Methods	8	(i32, i32) -> i32
+PlayableCharacterNode_Methods	9	(i32) -> nil
+PlayableCharacterNode_Methods	11	(i32) -> nil
+PlayableCharacterNode_Methods	12	(i32, i32) -> nil
+PlayableCharacterNode_Methods	15	(i32) -> i32
+PlayableCharacterNode_Methods	20	(i32) -> nil
+PlayableCharacterNode_Methods	21	(i32, i32) -> nil
+PlayableCharacterNode_Methods	22	(i32) -> nil
+PlayableCharacterNode_Methods	23	(i32, i32) -> i32
+PlayableCharacterNode_Methods	24	(i32) -> nil
+PlayableCharacterNode_Methods	25	(i32) -> i32
+PlayableCharacterNode_Methods	26	eabi
+PlayableCharacterNode_Methods	27	eabi
+PlayableCharacterNode_Methods	35	(i32) -> nil
+PlayableCharacterNode_Methods	36	(i32, i32) -> i32
+PlayableCharacterNode_Methods	42	(i32, i32) -> nil
+PlayableCharacterNode_Methods	43	(i32, i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	1	(i32, i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	2	(i32, i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	3	(i32) -> i32
+PlayableCharacterObjectInstanceContext_Methods	4	(i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	5	(i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	7	(i32, i32, i32, i32) -> i32
+PlayableCharacterObjectInstanceContext_Methods	8	(i32, i32, i32, i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	9	(i32, i32, i32, i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	10	(i32, i32, i32) -> i32
+PlayableCharacterObjectInstanceContext_Methods	11	(i32, i32) -> i32
+PlayableCharacterObjectInstanceContext_Methods	12	(i32) -> i32
+PlayableCharacterObjectInstanceContext_Methods	13	(i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	14	(i32, i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	15	(i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	16	(i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	17	eabi
+PlayableCharacterObjectInstanceContext_Methods	18	(i32, i32, i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	19	(i32, i32, i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	20	(i32, i32, i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	21	eabi
+PlayableCharacterObjectInstanceContext_Methods	22	(i32, i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	23	(i32, i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	24	(i32, i32, i32) -> nil
+PlayableCharacterObjectInstanceContext_Methods	25	(i32, i32) -> nil
+PlayableCharacterRelated_Methods	1	(i32, i32) -> nil
+PlayableCharacterRelated_Methods	2	(i32, i32) -> nil
+PlayableCharacterRelated_Methods	3	(i32, i32) -> nil
+PlayableCharacterRelated_Methods	4	(i32, i32, i32) -> i32
+RM2_Item_Methods	1	(i32, i32) -> nil
+RM2_Item_Methods	4	(i32, i32) -> i32
+RM2_Item_Methods	5	(i32, i32, i32, i32) -> i32
+RM2_Item_Methods	7	(i32, i32) -> nil
+RM2_Item_Methods	8	(i32, i32, i32, i32) -> nil
+RollerbrawlVehicle_Methods	1	(i32) -> nil
+RollerbrawlVehicle_Methods	2	(i32) -> i32
+RollerbrawlVehicle_Methods	3	(i32, i32) -> nil
+RollerbrawlVehicle_Methods	4	(i32, i32, i32) -> nil
+RollerbrawlVehicle_Methods	5	(i32, i32, i32, i32) -> nil
+RollerbrawlVehicle_Methods	6	(i32, i32, i32) -> i32
+RollerbrawlVehicle_Methods	7	eabi
+RollerbrawlVehicle_Methods	8	(i32) -> i32
+RollerbrawlVehicle_Methods	9	(i32, i32) -> i32
+RollerbrawlVehicle_Methods	10	(i32) -> i32
+RollerbrawlVehicle_Methods	11	(i32, i32, i32) -> nil
+RollerbrawlVehicle_Methods	12	(i32, i32) -> nil
+RollerbrawlVehicle_Methods	13	(i32) -> nil
+RollerbrawlVehicle_Methods	14	(i32) -> i32
+RollerbrawlVehicle_Methods	15	(i32) -> i32
+RollerbrawlVehicle_Methods	16	(i32, i32, i32) -> nil
+RollerbrawlVehicle_Methods	17	(i32) -> nil
+SM2Item_Methods	1	(i32, i32) -> nil
+SM2Item_Methods	4	(i32, i32) -> i32
+SM2Item_Methods	5	(i32, i32, i32, i32) -> i32
+SM2Item_Methods	7	(i32, i32) -> nil
+SM2Item_Methods	8	(i32, i32, i32, i32) -> nil
+SceneryBase_Methods	1	(i32, i32) -> nil
+SceneryBase_Methods	2	(i32, i32, i32) -> nil
+SceneryBase_Methods	3	(i32, i32, i32, i32) -> i32
+SceneryBase_Methods	4	(i32, i32, i32, i32, i32) -> nil
+SceneryBase_Methods	6	(i32, i32) -> nil
+SceneryBase_Methods	7	(i32, i32, i32, i32) -> i32
+SceneryBase_Methods	9	(i32, i32) -> nil
+SceneryBase_Methods	10	(i32, i32, i32) -> nil
+SceneryBase_Methods	11	(i32, i32, i32) -> i32
+SceneryBase_Methods	13	(i32, i32) -> nil
+SceneryBase_Methods	14	(i32, i32, i32) -> nil
+SceneryBase_Methods	15	(i32, i32, i32) -> i32
+SceneryBase_Methods	21	(i32) -> i32
+SceneryBase_Methods	22	(i32, i32) -> nil
+SceneryBase_Methods	23	(i32, i32) -> nil
+SceneryBase_Methods	25	(i32, i32) -> nil
+SceneryBase_Methods	26	(i32, i32, i32, i32) -> i32
+SceneryBase_Methods	27	(i32, i32, i32, i32, i32, i32, i32, i32) -> i32
+SceneryBase_Methods	28	(i32, i32, i32) -> i32
+SceneryBase_Methods	31	(i32, i32) -> nil
+SceneryBase_Methods	32	(i32) -> i32
+SceneryLeaf_Methods	1	(i32, i32) -> nil
+SceneryLeaf_Methods	2	(i32, i32, i32) -> nil
+SceneryLeaf_Methods	3	(i32, i32, i32, i32) -> i32
+SceneryLeaf_Methods	4	(i32, i32, i32, i32, i32) -> nil
+SceneryLeaf_Methods	6	(i32, i32) -> nil
+SceneryLeaf_Methods	7	(i32, i32, i32, i32) -> i32
+SceneryLeaf_Methods	9	(i32, i32) -> nil
+SceneryLeaf_Methods	10	(i32, i32, i32) -> nil
+SceneryLeaf_Methods	11	(i32, i32, i32) -> i32
+SceneryLeaf_Methods	13	(i32, i32) -> nil
+SceneryLeaf_Methods	14	(i32, i32, i32) -> nil
+SceneryLeaf_Methods	15	(i32, i32, i32) -> i32
+SceneryLeaf_Methods	21	(i32) -> i32
+SceneryLeaf_Methods	22	(i32, i32) -> nil
+SceneryLeaf_Methods	23	(i32, i32) -> nil
+SceneryLeaf_Methods	25	(i32, i32) -> nil
+SceneryLeaf_Methods	26	(i32, i32, i32, i32) -> i32
+SceneryLeaf_Methods	27	(i32, i32, i32, i32, i32, i32, i32, i32) -> i32
+SceneryLeaf_Methods	28	(i32, i32, i32) -> i32
+SceneryLeaf_Methods	31	(i32, i32) -> nil
+SceneryLeaf_Methods	32	(i32) -> i32
+SceneryNode_Methods	1	(i32, i32) -> nil
+SceneryNode_Methods	2	(i32, i32, i32) -> nil
+SceneryNode_Methods	3	(i32, i32, i32, i32) -> i32
+SceneryNode_Methods	4	(i32, i32, i32, i32, i32) -> nil
+SceneryNode_Methods	6	(i32, i32) -> nil
+SceneryNode_Methods	7	(i32, i32, i32, i32) -> i32
+SceneryNode_Methods	9	(i32, i32) -> nil
+SceneryNode_Methods	10	(i32, i32, i32) -> nil
+SceneryNode_Methods	11	(i32, i32, i32) -> i32
+SceneryNode_Methods	13	(i32, i32) -> nil
+SceneryNode_Methods	14	(i32, i32, i32) -> nil
+SceneryNode_Methods	15	(i32, i32, i32) -> i32
+SceneryNode_Methods	21	(i32) -> i32
+SceneryNode_Methods	22	(i32, i32) -> nil
+SceneryNode_Methods	23	(i32, i32) -> nil
+SceneryNode_Methods	25	(i32, i32) -> nil
+SceneryNode_Methods	26	(i32, i32, i32, i32) -> i32
+SceneryNode_Methods	27	(i32, i32, i32, i32, i32, i32, i32, i32) -> i32
+SceneryNode_Methods	28	(i32, i32, i32) -> i32
+SceneryNode_Methods	30	(i32, i32, i32) -> i32
+SceneryNode_Methods	31	(i32, i32) -> nil
+SceneryNode_Methods	32	(i32) -> i32
+SceneryNode_Methods	33	(i32) -> i32
+SceneryNode_Methods	34	(i32) -> i32
+SceneryRoot_Methods	1	(i32, i32) -> nil
+SceneryRoot_Methods	2	(i32, i32, i32) -> nil
+SceneryRoot_Methods	3	(i32, i32, i32, i32) -> i32
+SceneryRoot_Methods	4	(i32, i32, i32, i32, i32) -> nil
+SceneryRoot_Methods	6	(i32, i32) -> nil
+SceneryRoot_Methods	7	(i32, i32, i32, i32) -> i32
+SceneryRoot_Methods	9	(i32, i32) -> nil
+SceneryRoot_Methods	10	(i32, i32, i32) -> nil
+SceneryRoot_Methods	11	(i32, i32, i32) -> i32
+SceneryRoot_Methods	13	(i32, i32) -> nil
+SceneryRoot_Methods	14	(i32, i32, i32) -> nil
+SceneryRoot_Methods	15	(i32, i32, i32) -> i32
+SceneryRoot_Methods	21	(i32) -> i32
+SceneryRoot_Methods	22	(i32, i32) -> nil
+SceneryRoot_Methods	23	(i32, i32) -> nil
+SceneryRoot_Methods	25	(i32, i32) -> nil
+SceneryRoot_Methods	26	(i32, i32, i32, i32) -> i32
+SceneryRoot_Methods	27	(i32, i32, i32, i32, i32, i32, i32, i32) -> i32
+SceneryRoot_Methods	28	(i32, i32, i32) -> i32
+SceneryRoot_Methods	30	(i32, i32, i32) -> i32
+SceneryRoot_Methods	31	(i32, i32) -> nil
+SceneryRoot_Methods	32	(i32) -> i32
+SceneryRoot_Methods	33	(i32) -> i32
+SceneryRoot_Methods	34	(i32) -> i32
+ScenerySectionReader_Methods	1	(i32, i32) -> nil
+ScenerySectionReader_Methods	2	(i32, i32, i32, i32) -> nil
+ScenerySectionReader_Methods	3	(i32, i32, i32, i32) -> nil
+SceneryTypeSection_Reader	1	(i32, i32) -> nil
+SceneryTypeSection_Reader	2	(i32, i32, i32, i32) -> nil
+SceneryTypeSection_Reader	3	(i32, i32, i32, i32) -> nil
+SceneryType_0x1612_Methods	1	(i32, i32) -> nil
+SceneryType_0x1612_Methods	2	(i32, i32, i32) -> nil
+SceneryType_0x1612_Methods	3	(i32, i32, i32, i32) -> i32
+SceneryType_0x1612_Methods	4	(i32, i32, i32, i32, i32) -> nil
+SceneryType_0x1612_Methods	6	(i32, i32) -> nil
+SceneryType_0x1612_Methods	7	(i32, i32, i32, i32) -> i32
+SceneryType_0x1612_Methods	9	(i32, i32) -> nil
+SceneryType_0x1612_Methods	10	(i32, i32, i32) -> nil
+SceneryType_0x1612_Methods	11	(i32, i32, i32) -> i32
+SceneryType_0x1612_Methods	13	(i32, i32) -> nil
+SceneryType_0x1612_Methods	14	(i32, i32, i32) -> nil
+SceneryType_0x1612_Methods	15	(i32, i32, i32) -> i32
+SceneryType_0x1612_Methods	21	(i32) -> i32
+SceneryType_0x1612_Methods	22	(i32, i32) -> nil
+SceneryType_0x1612_Methods	23	(i32, i32) -> nil
+SceneryType_0x1612_Methods	25	(i32, i32) -> nil
+SceneryType_0x1612_Methods	26	(i32, i32, i32, i32) -> i32
+SceneryType_0x1612_Methods	27	(i32, i32, i32, i32, i32, i32, i32, i32) -> i32
+SceneryType_0x1612_Methods	28	(i32, i32, i32) -> i32
+SceneryType_0x1612_Methods	30	(i32, i32, i32) -> i32
+SceneryType_0x1612_Methods	31	(i32, i32) -> nil
+SceneryType_0x1612_Methods	32	(i32) -> i32
+SceneryType_0x1612_Methods	33	(i32) -> i32
+SceneryType_0x1612_Methods	34	(i32) -> i32
+ScriptEventCaller_Methods	1	(i32, i32) -> nil
+ScriptEventCaller_Methods	2	(i32, i32, i32) -> nil
+SectionReaderInterface_Methods	1	(i32, i32) -> nil
+SectionReaderInterface_Methods	2	(i32, i32, i32, i32) -> nil
+SectionReaderInterface_Methods	3	(i32, i32, i32, i32) -> nil
+SubSectionsReader_methods	1	(i32, i32) -> nil
+SubSectionsReader_methods	2	(i32, i32) -> nil
+SubSectionsReader_methods	3	(i32) -> i32
+SubSectionsReader_methods	4	(i32, i32) -> nil
+SubSectionsReader_methods	5	(i32) -> nil
+TriggerEventCaller_Methods_	1	(i32, i32) -> nil
+TriggerEventCaller_Methods_	2	(i32, i32, i32) -> nil
+TriggerNode_Methods	0	(i32, i32) -> nil
+TriggerNode_Methods	1	(i32, i32) -> nil
+TriggerNode_Methods	2	(i32, i32) -> nil
+TriggerNode_Methods	3	(i32, i32) -> nil
+TriggerNode_Methods	4	(i32, i32, i32) -> i32
+TriggerNode_Methods	5	(i32) -> i32
+TriggerNode_Methods	6	(i32, i32) -> nil
+TriggerNode_Methods	7	(i32, i32, i32) -> nil
+TriggerNode_Methods	8	(i32, i32) -> i32
+TriggerNode_Methods	9	(i32) -> nil
+TriggerNode_Methods	11	(i32) -> nil
+TriggerNode_Methods	12	(i32, i32) -> nil
+TriggerNode_Methods	13	(i32, i32) -> nil
+TriggerNode_Methods	14	(i32, i32) -> nil
+TriggerNode_Methods	15	(i32, i32) -> nil
+TriggerNode_Methods	20	(i32) -> nil
+TriggerNode_Methods	21	(i32, i32) -> nil
+TriggerNode_Methods	22	(i32) -> nil
+TriggerNode_Methods	23	(i32, i32) -> i32
+TriggerNode_Methods	24	(i32) -> nil
+TriggerNode_Methods	25	(i32) -> i32
+TriggerNode_Methods	26	eabi
+TriggerNode_Methods	27	eabi
+TriggerNode_Methods	35	(i32) -> nil
+TriggerNode_Methods	36	(i32, i32) -> i32
+TriggerNode_Methods	42	(i32, i32) -> nil
+TriggerNode_Methods	43	(i32, i32) -> nil
+UnkChunkInterfaceImp_Type1_methods	1	(i32) -> i32
+UnkChunkInterfaceImp_Type1_methods	2	(i32) -> i32
+UnkChunkInterfaceImp_Type1_methods	3	(i32) -> i32
+UnkChunkInterfaceImp_Type1_methods	4	(i32) -> i32
+UnkChunkInterfaceImp_Type1_methods	5	(i32, i32) -> nil
+UnkChunkInterfaceImp_Type1_methods	6	(i32, i32) -> nil
+UnkChunkInterfaceImp_Type1_methods	7	(i32, i32) -> nil
+UnkChunkInterfaceImp_Type2_methods	1	(i32) -> i32
+UnkChunkInterfaceImp_Type2_methods	2	(i32) -> i32
+UnkChunkInterfaceImp_Type2_methods	3	(i32) -> i32
+UnkChunkInterfaceImp_Type2_methods	4	(i32) -> i32
+UnkChunkInterfaceImp_Type2_methods	5	(i32, i32) -> nil
+UnkChunkInterfaceImp_Type2_methods	6	(i32, i32) -> nil
+UnkChunkInterfaceImp_Type2_methods	7	(i32, i32) -> nil
+UnkChunkInterface_methods	1	(i32) -> i32
+UnkChunkInterface_methods	2	(i32) -> i32
+UnkChunkInterface_methods	3	(i32) -> i32
+UnkChunkInterface_methods	4	(i32) -> i32
+UnkChunkInterface_methods	5	(i32, i32) -> nil
+UnkChunkInterface_methods	6	(i32, i32) -> nil
+UnkChunkInterface_methods	7	(i32, i32) -> nil
+UnkMatricesNode__Methods	1	(i32, i32) -> nil
+UnkMatricesNode__Methods	2	(i32, i32) -> nil
+UnkMatricesNode__Methods	3	(i32, i32) -> nil
+UnkMatricesNode__Methods	4	(i32, i32, i32) -> i32
+UnkMatricesNode__Methods	5	(i32) -> i32
+UnkMatricesNode__Methods	6	(i32, i32) -> nil
+UnkMatricesNode__Methods	7	(i32, i32, i32) -> nil
+UnkMatricesNode__Methods	8	(i32, i32) -> i32
+UnkMatricesNode__Methods	9	(i32) -> nil
+UnkMatricesNode__Methods	11	(i32) -> nil
+UnkMatricesNode__Methods	12	(i32, i32) -> nil
+UnkMatricesNode__Methods	15	(i32) -> i32
+UnkMatricesNode__Methods	20	(i32) -> nil
+UnkMatricesNode__Methods	21	(i32, i32) -> nil
+UnkMatricesNode__Methods	22	(i32) -> nil
+UnkMatricesNode__Methods	23	(i32, i32) -> i32
+UnkMatricesNode__Methods	24	(i32) -> nil
+UnkMatricesNode__Methods	25	(i32) -> i32
+UnkMatricesNode__Methods	26	eabi
+UnkMatricesNode__Methods	27	eabi
+UnkMatricesNode__Methods	35	(i32) -> nil
+UnkMatricesNode__Methods	36	(i32, i32) -> i32
+UnkMatricesNode__Methods	42	(i32, i32) -> nil
+UnkMatricesNode__Methods	43	(i32, i32) -> nil
+UnkNode_0x10_Methods	1	(i32, i32) -> nil
+UnkNode_0x10_Methods	2	(i32, i32) -> nil
+UnkNode_0x10_Methods	3	(i32, i32) -> nil
+UnkNode_0x10_Methods	4	(i32, i32, i32) -> i32
+UnkNode_0x10_Methods	5	(i32) -> i32
+UnkNode_0x10_Methods	6	(i32, i32) -> nil
+UnkNode_0x10_Methods	7	(i32, i32, i32) -> nil
+UnkNode_0x10_Methods	8	(i32, i32) -> i32
+UnkNode_0x10_Methods	9	(i32) -> nil
+UnkNode_0x10_Methods	11	(i32) -> nil
+UnkNode_0x10_Methods	12	(i32, i32) -> nil
+UnkNode_0x10_Methods	15	(i32) -> i32
+UnkNode_0x10_Methods	20	(i32) -> nil
+UnkNode_0x10_Methods	21	(i32, i32) -> nil
+UnkNode_0x10_Methods	22	(i32) -> nil
+UnkNode_0x10_Methods	23	(i32, i32) -> i32
+UnkNode_0x10_Methods	24	(i32) -> nil
+UnkNode_0x10_Methods	25	(i32) -> i32
+UnkNode_0x10_Methods	26	eabi
+UnkNode_0x10_Methods	27	eabi
+UnkNode_0x10_Methods	35	(i32) -> nil
+UnkNode_0x10_Methods	36	(i32, i32) -> i32
+UnkNode_0x10_Methods	42	(i32, i32) -> nil
+UnkNode_0x10_Methods	43	(i32, i32) -> nil
+UnkNode_0x11_Methods	1	(i32, i32) -> nil
+UnkNode_0x11_Methods	2	(i32, i32) -> nil
+UnkNode_0x11_Methods	3	(i32, i32) -> nil
+UnkNode_0x11_Methods	4	(i32, i32, i32) -> i32
+UnkNode_0x11_Methods	5	(i32) -> i32
+UnkNode_0x11_Methods	6	(i32, i32) -> nil
+UnkNode_0x11_Methods	7	(i32, i32, i32) -> nil
+UnkNode_0x11_Methods	8	(i32, i32) -> i32
+UnkNode_0x11_Methods	9	(i32) -> nil
+UnkNode_0x11_Methods	11	(i32) -> nil
+UnkNode_0x11_Methods	12	(i32, i32) -> nil
+UnkNode_0x11_Methods	15	(i32) -> i32
+UnkNode_0x11_Methods	20	(i32) -> nil
+UnkNode_0x11_Methods	21	(i32, i32) -> nil
+UnkNode_0x11_Methods	22	(i32) -> nil
+UnkNode_0x11_Methods	23	(i32, i32) -> i32
+UnkNode_0x11_Methods	24	(i32) -> nil
+UnkNode_0x11_Methods	25	(i32) -> i32
+UnkNode_0x11_Methods	26	eabi
+UnkNode_0x11_Methods	27	eabi
+UnkNode_0x11_Methods	35	(i32) -> nil
+UnkNode_0x11_Methods	36	(i32, i32) -> i32
+UnkNode_0x11_Methods	42	(i32, i32) -> nil
+UnkNode_0x11_Methods	43	(i32, i32) -> nil
+UnkNode_0x12_Methods	1	(i32, i32) -> nil
+UnkNode_0x12_Methods	2	(i32, i32) -> nil
+UnkNode_0x12_Methods	3	(i32, i32) -> nil
+UnkNode_0x12_Methods	4	(i32, i32, i32) -> i32
+UnkNode_0x12_Methods	5	(i32) -> i32
+UnkNode_0x12_Methods	6	(i32, i32) -> nil
+UnkNode_0x12_Methods	7	(i32, i32, i32) -> nil
+UnkNode_0x12_Methods	8	(i32, i32) -> i32
+UnkNode_0x12_Methods	9	(i32) -> nil
+UnkNode_0x12_Methods	11	(i32) -> nil
+UnkNode_0x12_Methods	12	(i32, i32) -> nil
+UnkNode_0x12_Methods	15	(i32) -> i32
+UnkNode_0x12_Methods	20	(i32) -> nil
+UnkNode_0x12_Methods	21	(i32, i32) -> nil
+UnkNode_0x12_Methods	22	(i32) -> nil
+UnkNode_0x12_Methods	23	(i32, i32) -> i32
+UnkNode_0x12_Methods	24	(i32) -> nil
+UnkNode_0x12_Methods	25	(i32) -> i32
+UnkNode_0x12_Methods	26	eabi
+UnkNode_0x12_Methods	27	eabi
+UnkNode_0x12_Methods	35	(i32) -> nil
+UnkNode_0x12_Methods	36	(i32, i32) -> i32
+UnkNode_0x12_Methods	42	(i32, i32) -> nil
+UnkNode_0x12_Methods	43	(i32, i32) -> nil
+UnkNode_0x13_Methods	1	(i32, i32) -> nil
+UnkNode_0x13_Methods	2	(i32, i32) -> nil
+UnkNode_0x13_Methods	3	(i32, i32) -> nil
+UnkNode_0x13_Methods	4	(i32, i32, i32) -> i32
+UnkNode_0x13_Methods	5	(i32) -> i32
+UnkNode_0x13_Methods	6	(i32, i32) -> nil
+UnkNode_0x13_Methods	7	(i32, i32, i32) -> nil
+UnkNode_0x13_Methods	8	(i32, i32) -> i32
+UnkNode_0x13_Methods	9	(i32) -> nil
+UnkNode_0x13_Methods	11	(i32) -> nil
+UnkNode_0x13_Methods	12	(i32, i32) -> nil
+UnkNode_0x13_Methods	15	(i32) -> i32
+UnkNode_0x13_Methods	20	(i32) -> nil
+UnkNode_0x13_Methods	21	(i32, i32) -> nil
+UnkNode_0x13_Methods	22	(i32) -> nil
+UnkNode_0x13_Methods	23	(i32, i32) -> i32
+UnkNode_0x13_Methods	24	(i32) -> nil
+UnkNode_0x13_Methods	25	(i32) -> i32
+UnkNode_0x13_Methods	26	eabi
+UnkNode_0x13_Methods	27	eabi
+UnkNode_0x13_Methods	35	(i32) -> nil
+UnkNode_0x13_Methods	36	(i32, i32) -> i32
+UnkNode_0x13_Methods	42	(i32, i32) -> nil
+UnkNode_0x13_Methods	43	(i32, i32) -> nil
+UnkNode_0x14_Methods	1	(i32, i32) -> nil
+UnkNode_0x14_Methods	2	(i32, i32) -> nil
+UnkNode_0x14_Methods	3	(i32, i32) -> nil
+UnkNode_0x14_Methods	4	(i32, i32, i32) -> i32
+UnkNode_0x14_Methods	5	(i32) -> i32
+UnkNode_0x14_Methods	6	(i32, i32) -> nil
+UnkNode_0x14_Methods	7	(i32, i32, i32) -> nil
+UnkNode_0x14_Methods	8	(i32, i32) -> i32
+UnkNode_0x14_Methods	9	(i32) -> nil
+UnkNode_0x14_Methods	11	(i32) -> nil
+UnkNode_0x14_Methods	12	(i32, i32) -> nil
+UnkNode_0x14_Methods	15	(i32) -> i32
+UnkNode_0x14_Methods	20	(i32) -> nil
+UnkNode_0x14_Methods	21	(i32, i32) -> nil
+UnkNode_0x14_Methods	22	(i32) -> nil
+UnkNode_0x14_Methods	23	(i32, i32) -> i32
+UnkNode_0x14_Methods	24	(i32) -> nil
+UnkNode_0x14_Methods	25	(i32) -> i32
+UnkNode_0x14_Methods	26	eabi
+UnkNode_0x14_Methods	27	eabi
+UnkNode_0x14_Methods	35	(i32) -> nil
+UnkNode_0x14_Methods	36	(i32, i32) -> i32
+UnkNode_0x14_Methods	42	(i32, i32) -> nil
+UnkNode_0x14_Methods	43	(i32, i32) -> nil
+UnkNode_0x16_Methods	1	(i32, i32) -> nil
+UnkNode_0x16_Methods	2	(i32, i32) -> nil
+UnkNode_0x16_Methods	3	(i32, i32) -> nil
+UnkNode_0x16_Methods	4	(i32, i32, i32) -> i32
+UnkNode_0x16_Methods	5	(i32) -> i32
+UnkNode_0x16_Methods	6	(i32, i32) -> nil
+UnkNode_0x16_Methods	7	(i32, i32, i32) -> nil
+UnkNode_0x16_Methods	8	(i32, i32) -> i32
+UnkNode_0x16_Methods	9	(i32) -> nil
+UnkNode_0x16_Methods	11	(i32) -> nil
+UnkNode_0x16_Methods	12	(i32, i32) -> nil
+UnkNode_0x16_Methods	15	(i32) -> i32
+UnkNode_0x16_Methods	20	(i32) -> nil
+UnkNode_0x16_Methods	21	(i32, i32) -> nil
+UnkNode_0x16_Methods	22	(i32) -> nil
+UnkNode_0x16_Methods	23	(i32, i32) -> i32
+UnkNode_0x16_Methods	24	(i32) -> nil
+UnkNode_0x16_Methods	25	(i32) -> i32
+UnkNode_0x16_Methods	26	eabi
+UnkNode_0x16_Methods	27	eabi
+UnkNode_0x16_Methods	35	(i32) -> nil
+UnkNode_0x16_Methods	36	(i32, i32) -> i32
+UnkNode_0x16_Methods	42	(i32, i32) -> nil
+UnkNode_0x16_Methods	43	(i32, i32) -> nil
+UnkNode_0x9_Methods	1	(i32, i32) -> nil
+UnkNode_0x9_Methods	2	(i32, i32) -> nil
+UnkNode_0x9_Methods	3	(i32, i32) -> nil
+UnkNode_0x9_Methods	4	(i32, i32, i32) -> i32
+UnkNode_0x9_Methods	5	(i32) -> i32
+UnkNode_0x9_Methods	6	(i32, i32) -> nil
+UnkNode_0x9_Methods	7	(i32, i32, i32) -> nil
+UnkNode_0x9_Methods	8	(i32, i32) -> i32
+UnkNode_0x9_Methods	9	(i32) -> nil
+UnkNode_0x9_Methods	11	(i32) -> nil
+UnkNode_0x9_Methods	12	(i32, i32) -> nil
+UnkNode_0x9_Methods	15	(i32) -> i32
+UnkNode_0x9_Methods	20	(i32) -> nil
+UnkNode_0x9_Methods	21	(i32, i32) -> nil
+UnkNode_0x9_Methods	22	(i32) -> nil
+UnkNode_0x9_Methods	23	(i32, i32) -> i32
+UnkNode_0x9_Methods	24	(i32) -> nil
+UnkNode_0x9_Methods	25	(i32) -> i32
+UnkNode_0x9_Methods	26	eabi
+UnkNode_0x9_Methods	27	eabi
+UnkNode_0x9_Methods	35	(i32) -> nil
+UnkNode_0x9_Methods	36	(i32, i32) -> i32
+UnkNode_0x9_Methods	42	(i32, i32) -> nil
+UnkNode_0x9_Methods	43	(i32, i32) -> nil
+UnkNode_0xD_Methods	1	(i32, i32) -> nil
+UnkNode_0xD_Methods	2	(i32, i32) -> nil
+UnkNode_0xD_Methods	3	(i32, i32) -> nil
+UnkNode_0xD_Methods	4	(i32, i32, i32) -> i32
+UnkNode_0xD_Methods	5	(i32) -> i32
+UnkNode_0xD_Methods	6	(i32, i32) -> nil
+UnkNode_0xD_Methods	7	(i32, i32, i32) -> nil
+UnkNode_0xD_Methods	8	(i32, i32) -> i32
+UnkNode_0xD_Methods	9	(i32) -> nil
+UnkNode_0xD_Methods	11	(i32) -> nil
+UnkNode_0xD_Methods	12	(i32, i32) -> nil
+UnkNode_0xD_Methods	15	(i32) -> i32
+UnkNode_0xD_Methods	20	(i32) -> nil
+UnkNode_0xD_Methods	21	(i32, i32) -> nil
+UnkNode_0xD_Methods	22	(i32) -> nil
+UnkNode_0xD_Methods	23	(i32, i32) -> i32
+UnkNode_0xD_Methods	24	(i32) -> nil
+UnkNode_0xD_Methods	25	(i32) -> i32
+UnkNode_0xD_Methods	26	eabi
+UnkNode_0xD_Methods	27	eabi
+UnkNode_0xD_Methods	35	(i32) -> nil
+UnkNode_0xD_Methods	36	(i32, i32) -> i32
+UnkNode_0xD_Methods	42	(i32, i32) -> nil
+UnkNode_0xD_Methods	43	(i32, i32) -> nil
+UnkNode_0xE_Methods	1	(i32, i32) -> nil
+UnkNode_0xE_Methods	2	(i32, i32) -> nil
+UnkNode_0xE_Methods	3	(i32, i32) -> nil
+UnkNode_0xE_Methods	4	(i32, i32, i32) -> i32
+UnkNode_0xE_Methods	5	(i32) -> i32
+UnkNode_0xE_Methods	6	(i32, i32) -> nil
+UnkNode_0xE_Methods	7	(i32, i32, i32) -> nil
+UnkNode_0xE_Methods	8	(i32, i32) -> i32
+UnkNode_0xE_Methods	9	(i32) -> nil
+UnkNode_0xE_Methods	11	(i32) -> nil
+UnkNode_0xE_Methods	12	(i32, i32) -> nil
+UnkNode_0xE_Methods	15	(i32) -> i32
+UnkNode_0xE_Methods	20	(i32) -> nil
+UnkNode_0xE_Methods	21	(i32, i32) -> nil
+UnkNode_0xE_Methods	22	(i32) -> nil
+UnkNode_0xE_Methods	23	(i32, i32) -> i32
+UnkNode_0xE_Methods	24	(i32) -> nil
+UnkNode_0xE_Methods	25	(i32) -> i32
+UnkNode_0xE_Methods	26	eabi
+UnkNode_0xE_Methods	27	eabi
+UnkNode_0xE_Methods	35	(i32) -> nil
+UnkNode_0xE_Methods	36	(i32, i32) -> i32
+UnkNode_0xE_Methods	42	(i32, i32) -> nil
+UnkNode_0xE_Methods	43	(i32, i32) -> nil
+UnkNode_0xF_Methods	1	(i32, i32) -> nil
+UnkNode_0xF_Methods	2	(i32, i32) -> nil
+UnkNode_0xF_Methods	3	(i32, i32) -> nil
+UnkNode_0xF_Methods	4	(i32, i32, i32) -> i32
+UnkNode_0xF_Methods	5	(i32) -> i32
+UnkNode_0xF_Methods	6	(i32, i32) -> nil
+UnkNode_0xF_Methods	7	(i32, i32, i32) -> nil
+UnkNode_0xF_Methods	8	(i32, i32) -> i32
+UnkNode_0xF_Methods	9	(i32) -> nil
+UnkNode_0xF_Methods	11	(i32) -> nil
+UnkNode_0xF_Methods	12	(i32, i32) -> nil
+UnkNode_0xF_Methods	15	(i32) -> i32
+UnkNode_0xF_Methods	20	(i32) -> nil
+UnkNode_0xF_Methods	21	(i32, i32) -> nil
+UnkNode_0xF_Methods	22	(i32) -> nil
+UnkNode_0xF_Methods	23	(i32, i32) -> i32
+UnkNode_0xF_Methods	24	(i32) -> nil
+UnkNode_0xF_Methods	25	(i32) -> i32
+UnkNode_0xF_Methods	26	eabi
+UnkNode_0xF_Methods	27	eabi
+UnkNode_0xF_Methods	35	(i32) -> nil
+UnkNode_0xF_Methods	36	(i32, i32) -> i32
+UnkNode_0xF_Methods	42	(i32, i32) -> nil
+UnkNode_0xF_Methods	43	(i32, i32) -> nil
+#conflict	D_002F3388	9	(i32, i32) -> i32 | (i32, i32) -> nil
+#conflict	D_002F3420	9	(i32, i32) -> i32 | (i32, i32) -> nil
+#conflict	D_002F34B8	9	(i32, i32) -> i32 | (i32, i32) -> nil
+#conflict	HoverboardVehicle_Methods	9	(i32, i32) -> i32 | (i32, i32) -> nil
+#conflict	HumiliskateVehicle_Methods	9	(i32, i32) -> i32 | (i32, i32) -> nil
+#conflict	InstanceContextUnkParent_methods	3	(i32) -> i32 | (i32) -> nil
+#conflict	InstanceContext_methods	2	(i32) -> i32 | (i32) -> nil
+#conflict	InstanceContext_methods	3	(i32) -> i32 | (i32) -> nil
+#conflict	InstanceContext_methods	4	(i32) -> i32 | (i32) -> nil | (i32, i32) -> i32
+#conflict	InstanceNodeType0_Methods	11	(i32) -> nil | (i32, i32) -> nil
+#conflict	InstanceNodeType0_Methods	28	(i32, i32, i32, i32) -> i32 | (i32, i32, i32, i32) -> nil
+#conflict	InstanceNodeType0_Methods	35	(i32, i32) -> nil | (i32) -> nil
+#conflict	RollerbrawlVehicle_Methods	9	(i32, i32) -> i32 | (i32, i32) -> nil
+#conflict	SceneryBase_Methods	2	(i32, i32, i32) -> nil | (i32, i32, i32, i32) -> nil
+#conflict	SceneryLeaf_Methods	2	(i32, i32, i32) -> nil | (i32, i32, i32, i32) -> nil
+#conflict	SceneryNode_Methods	2	(i32, i32, i32) -> nil | (i32, i32, i32, i32) -> nil
+#conflict	SceneryRoot_Methods	2	(i32, i32, i32) -> nil | (i32, i32, i32, i32) -> nil
+#conflict	SceneryType_0x1612_Methods	2	(i32, i32, i32) -> nil | (i32, i32, i32, i32) -> nil
+#vtable	AiPathSectionItemReader_Methods
+#vtable	AiPositionSectionItemReader_Methods
+#vtable	AlwaysCondition_Methods
+#vtable	AmbientLight_Methods
+#vtable	AnimationEndedCondition__Methods
+#vtable	AnimationItemReader_methods
+#vtable	AnimationProgressCondition__Methods
+#vtable	AnimationSectionReader_methods
+#vtable	ArchiveLoader_Methods
+#vtable	BanksHeader_methods
+#vtable	BaseTriggerNode_Methods
+#vtable	BehavioursItemReader_Methods
+#vtable	BinaryReader_Methods
+#vtable	BlendSkinItem_Methods
+#vtable	BlendSkinSectionReader_Methods
+#vtable	BuilderBaseFunctions
+#vtable	CameraNode_Methods
+#vtable	CameraSectionItem_Methods
+#vtable	CameraSectionReader_Methods
+#vtable	CameraSubtypeBase_Methods
+#vtable	CameraSubtype_0x1C02_Methods
+#vtable	CameraSubtype_0x1C03_Methods
+#vtable	CameraSubtype_0x1C04_Methods
+#vtable	CameraSubtype_0x1C06_Methods
+#vtable	CameraSubtype_0x1C09_Methods
+#vtable	CameraSubtype_0x1C0B_Methods
+#vtable	CameraSubtype_0x1C0C_Methods
+#vtable	CameraSubtype_0x1C0D_Methods
+#vtable	CameraSubtype_0x1C0E_Methods
+#vtable	CameraSubtype_0x1C0F_Methods
+#vtable	CameraSubtype_0xA19_Methods
+#vtable	CheckPersistentFlagCondition_Methods
+#vtable	ChunkLoadUtil_Rm2_Methods
+#vtable	ChunkLoadUtil_Sm2_Methods
+#vtable	ChunkManager__Methods
+#vtable	ChunkRenderingRelated__Methods
+#vtable	ChunkRenderingRelated__Type0_Methods
+#vtable	ChunkRm2Loader_Methods
+#vtable	ChunkSm2Loader_Methods
+#vtable	ClearFocusCommand_Methods
+#vtable	CodeModelItemReader_methods
+#vtable	CodeSectionItemReader_Methods
+#vtable	CodeSfxItem_Methods
+#vtable	CodeSubSectionReader_Methods
+#vtable	CollisionDataSectionReader_Methods
+#vtable	CollisionSurfaceItem_Methods
+#vtable	CollisionSurfaceSectionReader_Methods
+#vtable	CreateCrateContents_VTable
+#vtable	CutsceneReader_Methods
+#vtable	D_002EC4A8
+#vtable	D_002EE368
+#vtable	D_002EE4B8
+#vtable	D_002EE530
+#vtable	D_002EE568
+#vtable	D_002EE660
+#vtable	D_002EE698
+#vtable	D_002EEE88
+#vtable	D_002F0250
+#vtable	D_002F0320
+#vtable	D_002F0358
+#vtable	D_002F0380
+#vtable	D_002F03B0
+#vtable	D_002F21F0
+#vtable	D_002F2280
+#vtable	D_002F2460
+#vtable	D_002F2700
+#vtable	D_002F2850
+#vtable	D_002F2AD0
+#vtable	D_002F2BA8
+#vtable	D_002F2DA8
+#vtable	D_002F2DE0
+#vtable	D_002F2E98
+#vtable	D_002F2EB0
+#vtable	D_002F2F70
+#vtable	D_002F3388
+#vtable	D_002F3420
+#vtable	D_002F34B8
+#vtable	D_002F3550
+#vtable	D_002F35B0
+#vtable	D_002F35E0
+#vtable	D_002F3610
+#vtable	D_002F37A0
+#vtable	D_002F3808
+#vtable	D_002F3CB0
+#vtable	D_002F3D00
+#vtable	D_002F3D50
+#vtable	D_002F3DA0
+#vtable	D_002F3DF0
+#vtable	D_002F3E40
+#vtable	D_002F3EE0
+#vtable	D_002F3F30
+#vtable	D_002F3FD0
+#vtable	D_002F4020
+#vtable	D_002F4098
+#vtable	D_002F4138
+#vtable	D_002F4188
+#vtable	D_002F4200
+#vtable	D_002F4250
+#vtable	D_002F42A0
+#vtable	D_002F42F0
+#vtable	D_002F4368
+#vtable	D_002F43B8
+#vtable	D_002F4408
+#vtable	D_002F4458
+#vtable	D_002F44A8
+#vtable	D_002F44F8
+#vtable	D_002F4548
+#vtable	D_002F4598
+#vtable	D_002F4610
+#vtable	D_002F4688
+#vtable	D_002F46B0
+#vtable	D_002F46D8
+#vtable	D_002F4700
+#vtable	D_002F4750
+#vtable	D_002F4D90
+#vtable	D_002F50A0
+#vtable	D_002F5120
+#vtable	D_002F5180
+#vtable	D_002F5200
+#vtable	D_002F5390
+#vtable	D_002F53B8
+#vtable	D_002F5438
+#vtable	D_002F54B8
+#vtable	D_002F55B8
+#vtable	D_002F55F0
+#vtable	D_002F5628
+#vtable	D_002F5660
+#vtable	D_002F5698
+#vtable	D_002F56D0
+#vtable	D_002F5AF0
+#vtable	D_002F5C28
+#vtable	D_002F5C58
+#vtable	D_002F5C78
+#vtable	D_002F5C90
+#vtable	D_002F5CC0
+#vtable	D_002F5CE0
+#vtable	D_002F5CF8
+#vtable	D_002F5D30
+#vtable	D_002F5D48
+#vtable	D_002F5DD0
+#vtable	D_002F5E60
+#vtable	D_002F5EF0
+#vtable	D_002F5F28
+#vtable	D_002F6010
+#vtable	D_002F6140
+#vtable	D_002F6268
+#vtable	D_002F62D8
+#vtable	D_002F6360
+#vtable	D_002F63E8
+#vtable	D_002F68D0
+#vtable	D_002F69C0
+#vtable	D_002F6B20
+#vtable	D_002F6BE8
+#vtable	D_002F6C78
+#vtable	D_002F6CB0
+#vtable	D_002F6D08
+#vtable	D_002F6D60
+#vtable	D_002F6DE0
+#vtable	D_002F6E68
+#vtable	D_002F6EA0
+#vtable	D_002F6ED0
+#vtable	D_002F6F28
+#vtable	D_002F6F80
+#vtable	D_002F6FB0
+#vtable	D_002F90F8
+#vtable	D_002F9148
+#vtable	D_002F9198
+#vtable	D_002F91E8
+#vtable	D_002F9238
+#vtable	D_002F9288
+#vtable	D_002F92D8
+#vtable	D_002F9328
+#vtable	D_002F9378
+#vtable	D_002F93C8
+#vtable	D_002F9418
+#vtable	D_002F9468
+#vtable	D_002F94B8
+#vtable	D_002F9508
+#vtable	D_002F9558
+#vtable	D_002F95A8
+#vtable	D_002F9648
+#vtable	D_002F9698
+#vtable	D_002F9710
+#vtable	D_002F9760
+#vtable	D_002F97B0
+#vtable	D_002F9800
+#vtable	D_002F9850
+#vtable	D_002F98A0
+#vtable	D_002F98F0
+#vtable	D_002F9940
+#vtable	D_002F9B90
+#vtable	D_002FB448
+#vtable	D_002FB498
+#vtable	D_002FB4D0
+#vtable	D_002FB520
+#vtable	D_002FB558
+#vtable	D_002FB5B8
+#vtable	D_002FB5D0
+#vtable	D_002FB6B0
+#vtable	D_002FB6E8
+#vtable	D_002FB720
+#vtable	D_002FB770
+#vtable	D_002FB7A8
+#vtable	D_002FB7E0
+#vtable	D_002FB830
+#vtable	D_002FB868
+#vtable	D_002FBC00
+#vtable	D_002FBE38
+#vtable	D_002FBE60
+#vtable	D_002FBF28
+#vtable	D_002FBF40
+#vtable	D_002FC2E0
+#vtable	D_002FC430
+#vtable	D_002FC490
+#vtable	D_002FC500
+#vtable	D_002FC538
+#vtable	D_002FC5C8
+#vtable	D_002FC658
+#vtable	D_002FC700
+#vtable	D_002FC888
+#vtable	D_002FC910
+#vtable	D_002FC948
+#vtable	D_002FCEC8
+#vtable	D_002FD050
+#vtable	D_002FD210
+#vtable	D_002FD268
+#vtable	D_002FD2C0
+#vtable	D_002FF950
+#vtable	D_00300EB8
+#vtable	D_00301058
+#vtable	D_00301318
+#vtable	D_00302178
+#vtable	D_00302858
+#vtable	D_00302878
+#vtable	D_00302898
+#vtable	D_00302910
+#vtable	D_003029D8
+#vtable	D_00302A68
+#vtable	D_00302AA0
+#vtable	D_00302B18
+#vtable	D_00302B90
+#vtable	D_00302C08
+#vtable	D_00302C88
+#vtable	D_00302D08
+#vtable	D_00302D88
+#vtable	D_00302E88
+#vtable	D_00302F08
+#vtable	D_00302F30
+#vtable	D_00302F80
+#vtable	D_00302FF8
+#vtable	D_00303078
+#vtable	D_003030B8
+#vtable	D_00303138
+#vtable	D_003031B8
+#vtable	D_00303268
+#vtable	D_00303430
+#vtable	D_003035D0
+#vtable	D_003035F0
+#vtable	D_00303610
+#vtable	D_00303628
+#vtable	D_00303648
+#vtable	D_00303760
+#vtable	D_003037F0
+#vtable	D_00303880
+#vtable	D_00303910
+#vtable	D_003039A0
+#vtable	D_00303AB8
+#vtable	D_00303B48
+#vtable	D_00303BD8
+#vtable	D_003040F8
+#vtable	D_00304188
+#vtable	D_00304208
+#vtable	D_00304558
+#vtable	D_00304588
+#vtable	D_003045B8
+#vtable	D_003045E8
+#vtable	D_00304618
+#vtable	D_00304648
+#vtable	D_00304678
+#vtable	D_003046A8
+#vtable	D_003046D8
+#vtable	D_00304708
+#vtable	D_00304738
+#vtable	D_003048A8
+#vtable	D_003048F8
+#vtable	D_00304948
+#vtable	D_00304970
+#vtable	D_00304998
+#vtable	D_003049C0
+#vtable	D_00304AB8
+#vtable	D_00304BA0
+#vtable	D_00304BC8
+#vtable	D_00304BE8
+#vtable	D_00304C30
+#vtable	D_00304CA0
+#vtable	D_00304CF0
+#vtable	D_00304D30
+#vtable	D_00304D68
+#vtable	D_00304DA8
+#vtable	D_00304DF0
+#vtable	D_00305128
+#vtable	D_00305148
+#vtable	D_00305208
+#vtable	D_00305240
+#vtable	D_003052E0
+#vtable	D_003052F8
+#vtable	D_00305310
+#vtable	D_00305440
+#vtable	D_003054D8
+#vtable	D_00305570
+#vtable	D_00305608
+#vtable	D_00305900
+#vtable	D_003062D0
+#vtable	D_00306348
+#vtable	D_003063A0
+#vtable	D_00306418
+#vtable	D_00306470
+#vtable	D_003064C8
+#vtable	D_00306570
+#vtable	D_003065C8
+#vtable	D_00306640
+#vtable	D_00306698
+#vtable	D_003066F0
+#vtable	D_00306930
+#vtable	D_003069D0
+#vtable	D_003069F0
+#vtable	D_00306A70
+#vtable	D_00306AA8
+#vtable	D_00306B88
+#vtable	D_00306BC0
+#vtable	D_00306C78
+#vtable	D_00306CE8
+#vtable	D_00306EB0
+#vtable	D_00307018
+#vtable	D_00307148
+#vtable	D_003072D8
+#vtable	DefaultCaseCondition_Methods
+#vtable	DirectionalLight_Methods
+#vtable	DiskDataReaderMethods
+#vtable	DistanceFromPlayerCondition_Methods
+#vtable	DistanceFromSpawnCondition_Methods
+#vtable	EventCaller_interface_
+#vtable	Font_Methods
+#vtable	GameArchivesReader_Methods
+#vtable	GameCamera_Methods
+#vtable	GameMovieController_Methods
+#vtable	GameNode_Methods
+#vtable	GameObjectResourceTable_Methods
+#vtable	GamePadController_Methods
+#vtable	GameRendererController_Methods
+#vtable	GameResourceManagerPrototype_Methods
+#vtable	GameResourceManager_Methods
+#vtable	GameResourcesPrototype_Methods
+#vtable	GameResources_Methods
+#vtable	GameTrigger_Methods
+#vtable	GraphicsSectionItem_Methods
+#vtable	GraphicsSectionReader_Methods
+#vtable	HeaderScript_methods
+#vtable	HoverboardVehicle_Methods
+#vtable	HumiliskateVehicle_Methods
+#vtable	InstanceContextUnkParent_methods
+#vtable	InstanceContext_methods
+#vtable	InstanceCreationHelperBase_Methods
+#vtable	InstanceCreationHelperPlayableCharacter_Methods
+#vtable	InstanceCreationHelperType1_Methods
+#vtable	InstanceCreationHelperType2_Methods
+#vtable	InstanceCreationHelperType3_Methods
+#vtable	InstanceCreationHelperType4_Methods
+#vtable	InstanceCreationHelperType5_Methods
+#vtable	InstanceCreationHelperType6_Methods
+#vtable	InstanceCreationHelperType7_Methods
+#vtable	InstanceCreationHelperType8_Methods
+#vtable	InstanceFlagCondition_Methods
+#vtable	InstanceNodeBase_Methods
+#vtable	InstanceNodePrototype_Methods
+#vtable	InstanceNodeType0_Methods
+#vtable	InstanceNodeType1_Methods
+#vtable	InstanceNodeType8_Methods
+#vtable	InstancePropsHolderBase_Methods
+#vtable	InstancePropsHolderPlayableCharacter_Methods
+#vtable	InstancePropsHolderType1_Methods
+#vtable	InstancePropsHolderType2_Methods
+#vtable	InstancePropsHolderType3_Methods
+#vtable	InstancePropsHolderType4_Methods
+#vtable	InstancePropsHolderType5_Methods
+#vtable	InstancePropsHolderType6_Methods
+#vtable	InstancePropsHolderType7_Methods
+#vtable	InstancePropsHolderType8_Methods
+#vtable	InstanceSectionItem_Methods
+#vtable	InstanceSectionReader_Methods
+#vtable	InstanceTemplateItem_Methods
+#vtable	InstanceTypeCondition_Methods
+#vtable	ItemInterface_methods
+#vtable	ItemReaderInterface_methods
+#vtable	ItemSectionReader_methods
+#vtable	LightBase_Methods
+#vtable	LodItem_Methods
+#vtable	LodSectionReader_Methods
+#vtable	MajorScript_methods
+#vtable	MaterialItem_Methods
+#vtable	MaterialSectionReader_Methods
+#vtable	MeshTable_methods
+#vtable	MiniBigBoi_Methods
+#vtable	ModelSectionReader_Methods
+#vtable	ModelsItem_Methods
+#vtable	NegativeLight_Methods
+#vtable	NodeRelatedStruct_Methods
+#vtable	ObjectEventCaller_Methods
+#vtable	ObjectInstanceContextBase_Methods
+#vtable	ObjectInstanceContextType7_Methods
+#vtable	ObjectInstanceContextType8_Methods
+#vtable	ObjectInstanceItem_Methods
+#vtable	ObjectInstanceSectionReader_Methods
+#vtable	ObjectsItemFunctions
+#vtable	ObjectsSectionReader_Methods
+#vtable	OgiItemReader_Methods
+#vtable	OgiNode_Methods
+#vtable	OgiReader_Methods
+#vtable	PackageSecReader_methods
+#vtable	PathItem_Methods
+#vtable	PlayAnimationCommand_Methods
+#vtable	PlayableCharacterNode_Methods
+#vtable	PlayableCharacterObjectInstanceContext_Methods
+#vtable	PlayableCharacterRelated_Methods
+#vtable	PointLight_Methods
+#vtable	PositionSectionItemReader_Methods
+#vtable	RM2_Item_Methods
+#vtable	RandFloatCondition_Methods
+#vtable	RendererRelatedInGameController_Methods
+#vtable	RendererUtil_Methods
+#vtable	RequestFocusCommand_Methods
+#vtable	RigidModel2Item_Methods
+#vtable	RigidModel2SectionReader_Methods
+#vtable	RigidModelItem_Methods
+#vtable	RigidModelSectionReader_Methods
+#vtable	Rm2Reader_Methods
+#vtable	RollerbrawlVehicle_Methods
+#vtable	SM2Item_Methods
+#vtable	SM2Reader_Methods
+#vtable	SceneryBase_Methods
+#vtable	SceneryLeaf_Methods
+#vtable	SceneryNode_Methods
+#vtable	SceneryRoot_Methods
+#vtable	ScenerySectionReader_Methods
+#vtable	SceneryTypeSection_Reader
+#vtable	SceneryType_0x1612_Methods
+#vtable	ScriptBuilderFunctions
+#vtable	ScriptCommandInterface_Methods
+#vtable	ScriptEventCaller_Methods
+#vtable	ScriptSubItemReader_Methods
+#vtable	SectionReaderInterface_Methods
+#vtable	SkinItem_Methods
+#vtable	SkinSectionReader_Methods
+#vtable	SkydomeItem_Methods
+#vtable	SkydomeSectionReader_Methods
+#vtable	SoundSectionReader_Methods
+#vtable	SpawnResidentAgent_VTable
+#vtable	SubSectionsReader_methods
+#vtable	TextureItem_Methods
+#vtable	TriggerEventCaller_Methods_
+#vtable	TriggerItem_Methods
+#vtable	TriggerNode_Methods
+#vtable	TriggerSectionReader_Methods
+#vtable	TriggerSignalCommand_Methods
+#vtable	UnkChunkInterfaceImp_Type1_methods
+#vtable	UnkChunkInterfaceImp_Type2_methods
+#vtable	UnkChunkInterface_methods
+#vtable	UnkMatricesNode__Methods
+#vtable	UnkNode_0x10_Methods
+#vtable	UnkNode_0x11_Methods
+#vtable	UnkNode_0x12_Methods
+#vtable	UnkNode_0x13_Methods
+#vtable	UnkNode_0x14_Methods
+#vtable	UnkNode_0x16_Methods
+#vtable	UnkNode_0x9_Methods
+#vtable	UnkNode_0xD_Methods
+#vtable	UnkNode_0xE_Methods
+#vtable	UnkNode_0xF_Methods
+#vtable	VT_ResetGame
+#vtable	VT_RestartPrevious
+#vtable	VT_SetPlayerRespawnPosition
+#vtable	VehicleBase_Methods
+#vtable	VirtualTable_303370
+#vtable	VirtualTable_3033A8
+#vtable	vt_Cmd10_DoParticle
+#vtable	vt_Cmd110_Unknown
+#vtable	vt_Cmd111_CacheLinkedInstance
+#vtable	vt_Cmd113_Unknown
+#vtable	vt_Cmd114_Unknown
+#vtable	vt_Cmd115_Unknown
+#vtable	vt_Cmd116_Unknown
+#vtable	vt_Cmd117_Unknown
+#vtable	vt_Cmd118_Unknown
+#vtable	vt_Cmd119_Unknown
+#vtable	vt_Cmd11_DoSound
+#vtable	vt_Cmd120_PhysicsResetVelocity
+#vtable	vt_Cmd121_Unknown
+#vtable	vt_Cmd122_Unknown
+#vtable	vt_Cmd123_Unknown
+#vtable	vt_Cmd124_RunScriptSlot
+#vtable	vt_Cmd125_Unknown
+#vtable	vt_Cmd126_Unknown
+#vtable	vt_Cmd127_Unknown
+#vtable	vt_Cmd128_Unknown
+#vtable	vt_Cmd129_Unknown
+#vtable	vt_Cmd12_SetWobble
+#vtable	vt_Cmd130_Unknown
+#vtable	vt_Cmd131_Unknown
+#vtable	vt_Cmd132_Unknown
+#vtable	vt_Cmd133_Unknown
+#vtable	vt_Cmd134_Unknown
+#vtable	vt_Cmd135_Unknown
+#vtable	vt_Cmd136_Unknown
+#vtable	vt_Cmd137_Unknown
+#vtable	vt_Cmd138_Unknown
+#vtable	vt_Cmd139_Unknown
+#vtable	vt_Cmd13_ClearWobble
+#vtable	vt_Cmd140_Unknown
+#vtable	vt_Cmd141_Unknown
+#vtable	vt_Cmd142_Unknown
+#vtable	vt_Cmd143_Unknown
+#vtable	vt_Cmd144_Unknown
+#vtable	vt_Cmd145_Unknown
+#vtable	vt_Cmd146_Unknown
+#vtable	vt_Cmd147_Unknown
+#vtable	vt_Cmd148_Unknown
+#vtable	vt_Cmd149_Unknown
+#vtable	vt_Cmd14_NowMoveForwards
+#vtable	vt_Cmd150_Unknown
+#vtable	vt_Cmd151_Unknown
+#vtable	vt_Cmd152_Unknown
+#vtable	vt_Cmd153_Unknown
+#vtable	vt_Cmd156_Unknown
+#vtable	vt_Cmd157_Unknown
+#vtable	vt_Cmd158_Unknown
+#vtable	vt_Cmd159_Unknown
+#vtable	vt_Cmd15_NowMoveBackwards
+#vtable	vt_Cmd160_Unknown
+#vtable	vt_Cmd161_Unknown
+#vtable	vt_Cmd162_Unknown
+#vtable	vt_Cmd163_Unknown
+#vtable	vt_Cmd164_Unknown
+#vtable	vt_Cmd165_ForceVolumeController
+#vtable	vt_Cmd166_Unknown
+#vtable	vt_Cmd167_SetSurface
+#vtable	vt_Cmd168_Unknown
+#vtable	vt_Cmd169_Unknown
+#vtable	vt_Cmd16_NowStrafeLeft
+#vtable	vt_Cmd170_Unknown
+#vtable	vt_Cmd171_Unknown
+#vtable	vt_Cmd172_Unknown
+#vtable	vt_Cmd173_Unknown
+#vtable	vt_Cmd174_Unknown
+#vtable	vt_Cmd175_Unknown
+#vtable	vt_Cmd176_Unknown
+#vtable	vt_Cmd177_Unknown
+#vtable	vt_Cmd178_Unknown
+#vtable	vt_Cmd17_NowStrafeRight
+#vtable	vt_Cmd180_Unknown
+#vtable	vt_Cmd181_Unknown
+#vtable	vt_Cmd182_Unknown
+#vtable	vt_Cmd183_Unknown
+#vtable	vt_Cmd184_Unknown
+#vtable	vt_Cmd185_Unknown
+#vtable	vt_Cmd186_Unknown
+#vtable	vt_Cmd187_SetShadow
+#vtable	vt_Cmd188_SetShadowCircle
+#vtable	vt_Cmd189_SetShadowMesh
+#vtable	vt_Cmd18_NowTurnLeft
+#vtable	vt_Cmd190_SetShadowRectangle
+#vtable	vt_Cmd191_ShadowToggle
+#vtable	vt_Cmd192_Unknown
+#vtable	vt_Cmd193_Unknown
+#vtable	vt_Cmd194_Unknown
+#vtable	vt_Cmd195_Unknown
+#vtable	vt_Cmd196_Unknown
+#vtable	vt_Cmd197_DUMMY_197
+#vtable	vt_Cmd198_Unknown
+#vtable	vt_Cmd199_Unknown
+#vtable	vt_Cmd1_AddTrail
+#vtable	vt_Cmd200_Unknown
+#vtable	vt_Cmd202_Unknown
+#vtable	vt_Cmd203_Unknown
+#vtable	vt_Cmd204_Unknown
+#vtable	vt_Cmd205_Unknown
+#vtable	vt_Cmd206_Unknown
+#vtable	vt_Cmd207_Unknown
+#vtable	vt_Cmd208_Unknown
+#vtable	vt_Cmd209_Unknown
+#vtable	vt_Cmd210_Unknown
+#vtable	vt_Cmd211_Unknown
+#vtable	vt_Cmd212_Unknown
+#vtable	vt_Cmd213_Unknown
+#vtable	vt_Cmd214_ControllerRumble
+#vtable	vt_Cmd215_Unknown
+#vtable	vt_Cmd23_NowRotateJoint
+#vtable	vt_Cmd27_StoreCurrentSpace
+#vtable	vt_Cmd28_SetFocusToKey
+#vtable	vt_Cmd29_RotationWarp
+#vtable	vt_Cmd2_ClearTrail
+#vtable	vt_Cmd31_ClearThreats
+#vtable	vt_Cmd33_TriggerLinkedObjects
+#vtable	vt_Cmd34_SetState
+#vtable	vt_Cmd35_ToggleState
+#vtable	vt_Cmd36_NextRouteNode
+#vtable	vt_Cmd39_DiscardRoute
+#vtable	vt_Cmd3_PositionWarp
+#vtable	vt_Cmd40_SetLogicalRadius
+#vtable	vt_Cmd42_SetBehaviourPriority
+#vtable	vt_Cmd44_SetCollisions
+#vtable	vt_Cmd45_SetFocusToAgent
+#vtable	vt_Cmd47_AttachFocusObject
+#vtable	vt_Cmd48_DropAttachedObject
+#vtable	vt_Cmd49_ThrowAttachedObject
+#vtable	vt_Cmd4_SetKey
+#vtable	vt_Cmd50_UnsupportOverFocus
+#vtable	vt_Cmd513_CA_PickUpWumpa
+#vtable	vt_Cmd514_CreateDamage
+#vtable	vt_Cmd515_SetAgent
+#vtable	vt_Cmd518_SetCrate
+#vtable	vt_Cmd519_TriggerBalancedCrateFalling
+#vtable	vt_Cmd51_UnsupportAbove
+#vtable	vt_Cmd520_CA_PickUpHealth
+#vtable	vt_Cmd521_SetPlayerInput
+#vtable	vt_Cmd522_TriggerAllNitroCrates
+#vtable	vt_Cmd523_ApplyVelocity
+#vtable	vt_Cmd524_SetKeyNearestPlayer
+#vtable	vt_Cmd525_RaycastFocusPosition
+#vtable	vt_Cmd526_ApplyVelocityToSelf
+#vtable	vt_Cmd527_SetChiChiGrass
+#vtable	vt_Cmd528_ReduceHitPoints
+#vtable	vt_Cmd529_SetHitPoints
+#vtable	vt_Cmd530_DUMMY_SetRayTests
+#vtable	vt_Cmd532_DUMMY_NowGoForwardCollidable
+#vtable	vt_Cmd533_NowGoBackCollidable
+#vtable	vt_Cmd534_SetGlobalProgression
+#vtable	vt_Cmd535_AddCrystal
+#vtable	vt_Cmd536_DUMMY_536
+#vtable	vt_Cmd537_AddGem
+#vtable	vt_Cmd538_DUMMY_538
+#vtable	vt_Cmd539_CA_SetPickup
+#vtable	vt_Cmd53_ClearCollisions
+#vtable	vt_Cmd540_CA_SetProjectile
+#vtable	vt_Cmd548_Shoot
+#vtable	vt_Cmd549_GetShortRoute
+#vtable	vt_Cmd550_DUMMY_FuelPayGate
+#vtable	vt_Cmd551_OpenAllLinkedFurniture
+#vtable	vt_Cmd552_CloseAllLinkedFurniture
+#vtable	vt_Cmd553_AttachAllLinkedAgents
+#vtable	vt_Cmd554_DetachAllLinkedAgents
+#vtable	vt_Cmd555_SetVehicleHumiliskate
+#vtable	vt_Cmd556_SetFocusToPlayer
+#vtable	vt_Cmd558_SetFocusProperties
+#vtable	vt_Cmd559_SetCamera
+#vtable	vt_Cmd55_BroadcastUserMessage
+#vtable	vt_Cmd560_RestoreCameraDefaults
+#vtable	vt_Cmd561_LinkToFocusCharacter
+#vtable	vt_Cmd562_UnlinkCharacters
+#vtable	vt_Cmd563_DamageOriginator
+#vtable	vt_Cmd566_Unknown
+#vtable	vt_Cmd567_Unknown
+#vtable	vt_Cmd568_Unknown
+#vtable	vt_Cmd569_ExitVehicleMode
+#vtable	vt_Cmd56_ClearAnimation
+#vtable	vt_Cmd570_SetVehicleRollerbrawl
+#vtable	vt_Cmd571_SetVehicleHoverboard
+#vtable	vt_Cmd572_Unknown
+#vtable	vt_Cmd573_Unknown
+#vtable	vt_Cmd574_Unknown
+#vtable	vt_Cmd575_Unknown
+#vtable	vt_Cmd576_Unknown
+#vtable	vt_Cmd577_BecomeSticky
+#vtable	vt_Cmd578_Unknown
+#vtable	vt_Cmd579_Unknown
+#vtable	vt_Cmd57_RequestAttachmentFocus
+#vtable	vt_Cmd580_Unknown
+#vtable	vt_Cmd581_BecomeNormal
+#vtable	vt_Cmd582_Unknown
+#vtable	vt_Cmd583_Unknown
+#vtable	vt_Cmd584_DUMMY_584
+#vtable	vt_Cmd586_DUMMY_586
+#vtable	vt_Cmd587_Unknown
+#vtable	vt_Cmd588_PlayerFaceTowardsCamera
+#vtable	vt_Cmd589_CutsceneStart
+#vtable	vt_Cmd590_CutsceneEnd
+#vtable	vt_Cmd591_Unknown
+#vtable	vt_Cmd592_CameraSaveParams
+#vtable	vt_Cmd594_ToggleCutsceneCamera
+#vtable	vt_Cmd595_Unknown
+#vtable	vt_Cmd596_StartWhackaworm
+#vtable	vt_Cmd597_ProgressWhackaworm
+#vtable	vt_Cmd598_EndWhackaworm
+#vtable	vt_Cmd599_Unknown
+#vtable	vt_Cmd59_RequestMessengersFocus
+#vtable	vt_Cmd5_NextKey
+#vtable	vt_Cmd600_Unknown
+#vtable	vt_Cmd601_SetVehicleWrestleCreature
+#vtable	vt_Cmd602_FadeoutScreen
+#vtable	vt_Cmd603_DisplayBottomText
+#vtable	vt_Cmd604_Unknown
+#vtable	vt_Cmd605_DismissCharacter
+#vtable	vt_Cmd606_CameraFocusObject
+#vtable	vt_Cmd607_CameraStopFocusObject
+#vtable	vt_Cmd608_ClearBottomText
+#vtable	vt_Cmd609_DUMMY_609
+#vtable	vt_Cmd60_SetFocusPosition
+#vtable	vt_Cmd610_DUMMY_610
+#vtable	vt_Cmd611_Unknown
+#vtable	vt_Cmd612_Unknown
+#vtable	vt_Cmd613_DisablePlayerControl
+#vtable	vt_Cmd614_Unknown
+#vtable	vt_Cmd615_Unknown
+#vtable	vt_Cmd616_Unknown
+#vtable	vt_Cmd617_Unknown
+#vtable	vt_Cmd618_ForceGameOver
+#vtable	vt_Cmd619_ShowBottomText
+#vtable	vt_Cmd61_StopMoving
+#vtable	vt_Cmd620_HideBottomText
+#vtable	vt_Cmd621_Unknown
+#vtable	vt_Cmd623_Unknown
+#vtable	vt_Cmd624_EnableVarPercept629
+#vtable	vt_Cmd625_SwitchCharacter
+#vtable	vt_Cmd626_Unknown
+#vtable	vt_Cmd627_Unknown
+#vtable	vt_Cmd628_Unknown
+#vtable	vt_Cmd629_Unknown
+#vtable	vt_Cmd62_AddNoiseToFocusPosition
+#vtable	vt_Cmd630_Unknown
+#vtable	vt_Cmd631_Unknown
+#vtable	vt_Cmd632_Unknown
+#vtable	vt_Cmd633_SetPlayerMode
+#vtable	vt_Cmd634_PlayMovie
+#vtable	vt_Cmd636_AddAmmo
+#vtable	vt_Cmd637_Unknown
+#vtable	vt_Cmd638_EnableBossMode
+#vtable	vt_Cmd639_DamageBoss
+#vtable	vt_Cmd63_RestartDefaultBehaviour
+#vtable	vt_Cmd640_ExitBossMode
+#vtable	vt_Cmd641_Unknown
+#vtable	vt_Cmd645_Unknown
+#vtable	vt_Cmd646_Unknown
+#vtable	vt_Cmd647_SetGlobalProgression2
+#vtable	vt_Cmd648_Unknown
+#vtable	vt_Cmd649_Unknown
+#vtable	vt_Cmd650_Unknown
+#vtable	vt_Cmd651_Unknown
+#vtable	vt_Cmd652_CameraTopdownMode
+#vtable	vt_Cmd654_PlayCredits
+#vtable	vt_Cmd655_Unknown
+#vtable	vt_Cmd656_Unknown
+#vtable	vt_Cmd657_DisplayBottomTextInstance
+#vtable	vt_Cmd658_Unknown
+#vtable	vt_Cmd659_Unknown
+#vtable	vt_Cmd660_Unknown
+#vtable	vt_Cmd661_Unknown
+#vtable	vt_Cmd662_ResetCamera
+#vtable	vt_Cmd66_ClearUserMessage
+#vtable	vt_Cmd67_RequestMessSourceAsFocus
+#vtable	vt_Cmd68_SetCounter
+#vtable	vt_Cmd69_ModifyCounter
+#vtable	vt_Cmd70_ContinueColliderMotion
+#vtable	vt_Cmd71_RevertColliderMotion
+#vtable	vt_Cmd72_ColliderLaunchNow
+#vtable	vt_Cmd74_ForceAnimationUpdate
+#vtable	vt_Cmd75_DestroySpawnedAttachment
+#vtable	vt_Cmd76_ApplyImpulse
+#vtable	vt_Cmd77_RequestDetach
+#vtable	vt_Cmd78_SetObject
+#vtable	vt_Cmd79_Keep
+#vtable	vt_Cmd80_AttachSpring
+#vtable	vt_Cmd81_DetachAllSprings
+#vtable	vt_Cmd82_SetContactSpringy
+#vtable	vt_Cmd84_ClearContactResponse
+#vtable	vt_Cmd85_DestroyMe
+#vtable	vt_Cmd86_SetSound
+#vtable	vt_Cmd87_AlterWobblePhase
+#vtable	vt_Cmd88_BeginMusic
+#vtable	vt_Cmd89_EndContextMusic
+#vtable	vt_Cmd92_AddLives
+#vtable	vt_Cmd95_Unknown
+#vtable	vt_Cmd96_Unknown
+#vtable	vt_Cmd97_ClearAgentRef1
+#vtable	vt_Cmd98_ClearAgentRef2
+#vtable	vt_Cond102_Unknown
+#vtable	vt_Cond103_Unknown
+#vtable	vt_Cond104_Unknown
+#vtable	vt_Cond105_Unknown
+#vtable	vt_Cond106_Unknown
+#vtable	vt_Cond107_Unknown
+#vtable	vt_Cond108_Unknown
+#vtable	vt_Cond109_Unknown
+#vtable	vt_Cond110_Unknown
+#vtable	vt_Cond111_Unknown
+#vtable	vt_Cond112_Unknown
+#vtable	vt_Cond113_Unknown
+#vtable	vt_Cond114_Unknown
+#vtable	vt_Cond115_AlwaysZero
+#vtable	vt_Cond116_Unknown
+#vtable	vt_Cond117_GotUserMessageOnceEquals
+#vtable	vt_Cond118_HasXLinks
+#vtable	vt_Cond119_Unknown
+#vtable	vt_Cond11_CurrentKey
+#vtable	vt_Cond120_Unknown
+#vtable	vt_Cond121_Unknown
+#vtable	vt_Cond122_Unknown
+#vtable	vt_Cond124_Unknown
+#vtable	vt_Cond125_Unknown
+#vtable	vt_Cond126_Unknown
+#vtable	vt_Cond127_Unknown
+#vtable	vt_Cond128_Unknown
+#vtable	vt_Cond132_KeyPathOnLastKey
+#vtable	vt_Cond133_Unknown
+#vtable	vt_Cond134_Unknown
+#vtable	vt_Cond135_Unknown
+#vtable	vt_Cond136_Unknown
+#vtable	vt_Cond137_KeyPathNumKeys
+#vtable	vt_Cond138_Unknown
+#vtable	vt_Cond139_Unknown
+#vtable	vt_Cond13_GetRoute
+#vtable	vt_Cond140_Unknown
+#vtable	vt_Cond141_Unknown
+#vtable	vt_Cond142_Unknown
+#vtable	vt_Cond143_Unknown
+#vtable	vt_Cond144_Unknown
+#vtable	vt_Cond145_Unknown
+#vtable	vt_Cond146_Unknown
+#vtable	vt_Cond147_Unknown
+#vtable	vt_Cond148_Unknown
+#vtable	vt_Cond149_Unknown
+#vtable	vt_Cond14_GotKeys
+#vtable	vt_Cond150_Unknown
+#vtable	vt_Cond151_Unknown
+#vtable	vt_Cond152_Unknown
+#vtable	vt_Cond153_Unknown
+#vtable	vt_Cond154_Unknown
+#vtable	vt_Cond155_Unknown
+#vtable	vt_Cond156_Unknown
+#vtable	vt_Cond157_Unknown
+#vtable	vt_Cond158_Unknown
+#vtable	vt_Cond159_Unknown
+#vtable	vt_Cond160_Unknown
+#vtable	vt_Cond161_Unknown
+#vtable	vt_Cond162_Unknown
+#vtable	vt_Cond163_Unknown
+#vtable	vt_Cond167_Unknown
+#vtable	vt_Cond168_Unknown
+#vtable	vt_Cond169_Unknown
+#vtable	vt_Cond170_Unknown
+#vtable	vt_Cond171_Unknown
+#vtable	vt_Cond172_Unknown
+#vtable	vt_Cond173_Unknown
+#vtable	vt_Cond174_Unknown
+#vtable	vt_Cond175_Unknown
+#vtable	vt_Cond176_ChunksLoaded
+#vtable	vt_Cond177_Unknown
+#vtable	vt_Cond1_IsCollidable
+#vtable	vt_Cond20_InsideEdgeStartNode
+#vtable	vt_Cond21_InsideEdgeEndNode
+#vtable	vt_Cond22_MeFacingFocus
+#vtable	vt_Cond23_FocusFacingMe
+#vtable	vt_Cond24_ClearLineOfSightToFocus
+#vtable	vt_Cond25_FocusAgentCanSeeMe
+#vtable	vt_Cond26_CanSeeFocus
+#vtable	vt_Cond27_MeFacingRouteNode
+#vtable	vt_Cond28_ClearLineOfSightToRouteNode
+#vtable	vt_Cond29_HeightAboveFocus
+#vtable	vt_Cond35_MeFacingCamera
+#vtable	vt_Cond36_CameraFacingMe
+#vtable	vt_Cond37_InCameraFrustrum
+#vtable	vt_Cond38_ClearLineOfSightToCamera
+#vtable	vt_Cond39_CameraCanSeeMe
+#vtable	vt_Cond40_HeadLookingAtFocus
+#vtable	vt_Cond41_HeadCanSeeFocus
+#vtable	vt_Cond42_HeadLookingAtRouteNode
+#vtable	vt_Cond43_FocusHeadLookingAtMe
+#vtable	vt_Cond44_FocusHeadCanSeeMe
+#vtable	vt_Cond45_GotAnyFocus
+#vtable	vt_Cond46_FocusActorEquals
+#vtable	vt_Cond48_AttachedToAnAgent
+#vtable	vt_Cond49_GotAttachedObject
+#vtable	vt_Cond4_IsVisible
+#vtable	vt_Cond50_GotAnyUserMessage
+#vtable	vt_Cond512_PlayerHitPoints
+#vtable	vt_Cond514_PlayerIsCrouching
+#vtable	vt_Cond515_PlayerIsGrounded
+#vtable	vt_Cond517_MeToPlayerSqrDist
+#vtable	vt_Cond518_AgentIsOnGround
+#vtable	vt_Cond519_CrateHasRedWumpa
+#vtable	vt_Cond51_GotUserMessageEquals
+#vtable	vt_Cond520_AgentWasTouched
+#vtable	vt_Cond521_AgentWasSpun
+#vtable	vt_Cond522_AgentWasKneeDropped
+#vtable	vt_Cond523_AgentWasSlid
+#vtable	vt_Cond524_AgentHitPoints
+#vtable	vt_Cond525_CanMoveForwards
+#vtable	vt_Cond526_CanMoveBackwards
+#vtable	vt_Cond527_CanStrafeLeft
+#vtable	vt_Cond528_CanStrafeRight
+#vtable	vt_Cond529_CanJumpForwards
+#vtable	vt_Cond52_CurrentKeyEquals
+#vtable	vt_Cond530_CanFall
+#vtable	vt_Cond531_WillHitLowWall
+#vtable	vt_Cond532_WillHitWall
+#vtable	vt_Cond533_WillRunOffCliff
+#vtable	vt_Cond534_AgentWasAttacked
+#vtable	vt_Cond535_AgentWasJumpedOn
+#vtable	vt_Cond536_AgentWasWalkedInto
+#vtable	vt_Cond537_AgentWasHeadbutted
+#vtable	vt_Cond538_PlayerToMyFocusSqrDist
+#vtable	vt_Cond539_WumpaNeededForPayGate
+#vtable	vt_Cond53_TouchingTerrain
+#vtable	vt_Cond540_MeFacingPlayer
+#vtable	vt_Cond541_PlayerFacingMe
+#vtable	vt_Cond542_ClearLineOfSightToPlayer
+#vtable	vt_Cond543_CanSeePlayer
+#vtable	vt_Cond544_PlayerCanSeeMe
+#vtable	vt_Cond545_NodeTraffic
+#vtable	vt_Cond546_NodeIsAirborne
+#vtable	vt_Cond547_EdgeNeedsJump
+#vtable	vt_Cond548_EdgeNeedsFlying
+#vtable	vt_Cond54_TouchingAnyAgent
+#vtable	vt_Cond550_EdgeNeedsLongJump
+#vtable	vt_Cond551_EdgeNeedsHighJump
+#vtable	vt_Cond552_HeightAbovePlayer
+#vtable	vt_Cond553_HeadLookingAtPlayer
+#vtable	vt_Cond554_HeadCanSeePlayer
+#vtable	vt_Cond555_PlayerHeadLookingAtMe
+#vtable	vt_Cond556_PlayerHeadCanSeeMe
+#vtable	vt_Cond557_PlayerIsMoving
+#vtable	vt_Cond558_PlayerIsWalking
+#vtable	vt_Cond559_PlayerIsRunning
+#vtable	vt_Cond55_GotAttachmentOnExit
+#vtable	vt_Cond560_PlayerIsCrawling
+#vtable	vt_Cond561_PlayerIsFalling
+#vtable	vt_Cond562_PlayerIsCoOpLinked
+#vtable	vt_Cond563_PlayerHoldingMultiTool
+#vtable	vt_Cond564_PlayerIsSlamming
+#vtable	vt_Cond565_PlayerIsSpinning
+#vtable	vt_Cond566_PlayerIsJumping
+#vtable	vt_Cond567_HeadCanSeePlayerUnblocked
+#vtable	vt_Cond568_AmIHarmful
+#vtable	vt_Cond569_Unknown
+#vtable	vt_Cond56_GotFocusObject
+#vtable	vt_Cond570_Unknown
+#vtable	vt_Cond571_Unknown
+#vtable	vt_Cond572_CutsceneSkipped
+#vtable	vt_Cond573_Unknown
+#vtable	vt_Cond574_Unknown
+#vtable	vt_Cond575_Unknown
+#vtable	vt_Cond576_Unknown
+#vtable	vt_Cond577_Unknown
+#vtable	vt_Cond578_Unknown
+#vtable	vt_Cond579_IsChargedShot
+#vtable	vt_Cond57_GotFocusPosition
+#vtable	vt_Cond580_IsDownBlast
+#vtable	vt_Cond581_Unknown
+#vtable	vt_Cond582_Unknown
+#vtable	vt_Cond583_Unknown
+#vtable	vt_Cond584_Unknown
+#vtable	vt_Cond585_Unknown
+#vtable	vt_Cond586_Unknown
+#vtable	vt_Cond587_Unknown
+#vtable	vt_Cond588_Unknown
+#vtable	vt_Cond589_HitByPunch
+#vtable	vt_Cond58_GotAnimationTimeRemaining
+#vtable	vt_Cond590_HitByBodySlam2
+#vtable	vt_Cond591_HitBySpinHitbox
+#vtable	vt_Cond592_HitByBodySlamHitbox
+#vtable	vt_Cond593_Unknown
+#vtable	vt_Cond594_IsVehicleRollerbrawl
+#vtable	vt_Cond595_Unknown
+#vtable	vt_Cond596_IsVehicleHumiliskate
+#vtable	vt_Cond597_Unknown
+#vtable	vt_Cond598_IsVehicle3
+#vtable	vt_Cond599_Unknown
+#vtable	vt_Cond59_CounterValue
+#vtable	vt_Cond600_Unknown
+#vtable	vt_Cond601_Unknown
+#vtable	vt_Cond602_Unknown
+#vtable	vt_Cond603_Unknown
+#vtable	vt_Cond604_Unknown
+#vtable	vt_Cond605_Unknown
+#vtable	vt_Cond606_Unknown
+#vtable	vt_Cond607_Unknown
+#vtable	vt_Cond608_Unknown
+#vtable	vt_Cond609_Unknown
+#vtable	vt_Cond60_CounterValueEqualsThreshold
+#vtable	vt_Cond610_HitByCortexBolt
+#vtable	vt_Cond611_Unknown
+#vtable	vt_Cond612_Unknown
+#vtable	vt_Cond613_Unknown
+#vtable	vt_Cond614_Unknown
+#vtable	vt_Cond615_Unknown
+#vtable	vt_Cond616_Unknown
+#vtable	vt_Cond617_IsPushingObject
+#vtable	vt_Cond618_Unknown
+#vtable	vt_Cond619_Unknown
+#vtable	vt_Cond61_IsResting
+#vtable	vt_Cond620_Unknown
+#vtable	vt_Cond621_Unknown
+#vtable	vt_Cond622_Unknown
+#vtable	vt_Cond623_HasActorWeight
+#vtable	vt_Cond624_Unknown
+#vtable	vt_Cond625_Unknown
+#vtable	vt_Cond626_Unknown
+#vtable	vt_Cond627_Unknown
+#vtable	vt_Cond628_Unknown
+#vtable	vt_Cond629_Unknown
+#vtable	vt_Cond62_SqrMoveSpeed
+#vtable	vt_Cond630_Unknown
+#vtable	vt_Cond631_Unknown
+#vtable	vt_Cond632_Unknown
+#vtable	vt_Cond633_Unknown
+#vtable	vt_Cond634_HasAmmo
+#vtable	vt_Cond635_Unknown
+#vtable	vt_Cond636_Unknown
+#vtable	vt_Cond637_Unknown
+#vtable	vt_Cond638_Unknown
+#vtable	vt_Cond639_GlobalProgression
+#vtable	vt_Cond63_FocusHasAttachment
+#vtable	vt_Cond640_Unknown
+#vtable	vt_Cond641_IsMoviePlaying
+#vtable	vt_Cond642_Unknown
+#vtable	vt_Cond643_Unknown
+#vtable	vt_Cond644_Unknown
+#vtable	vt_Cond64_LostAllAttachments
+#vtable	vt_Cond65_IsBusy
+#vtable	vt_Cond66_FocusIsBusy
+#vtable	vt_Cond68_MeToCurrentKeySqrDist
+#vtable	vt_Cond6_IsInExternalScript
+#vtable	vt_Cond70_SpeedTowardsNextKey
+#vtable	vt_Cond72_BoxAboveIsOverlapped
+#vtable	vt_Cond73_GotLinkedObject
+#vtable	vt_Cond74_XCycle
+#vtable	vt_Cond75_YCycle
+#vtable	vt_Cond76_ZCycle
+#vtable	vt_Cond77_GotAgentRef1
+#vtable	vt_Cond78_GotAgentRef2
+#vtable	vt_Cond79_AgentRef1ActorEquals
+#vtable	vt_Cond80_AgentRef2ActorEquals
+#vtable	vt_Cond81_Unknown
+#vtable	vt_Cond82_Unknown
+#vtable	vt_Cond83_Unknown
+#vtable	vt_Cond84_Unknown
+#vtable	vt_Cond85_Unknown
+#vtable	vt_Cond86_Unknown
+#vtable	vt_Cond87_Unknown
+#vtable	vt_Cond88_DistanceToTarget
+#vtable	vt_Cond89_Unknown
+#vtable	vt_Cond8_IsPathComplete
+#vtable	vt_Cond90_Unknown
+#vtable	vt_Cond91_ObjectInstanceByteAt
+#vtable	vt_Cond92_InstanceSubtype
+#vtable	vt_Cond93_Unknown
+#vtable	vt_Cond94_Unknown
+#vtable	vt_Cond95_Unknown
+#vtable	vt_Cond96_Unknown
+#vtable	vt_Cond97_Unknown
